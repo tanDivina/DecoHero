@@ -500,3 +500,16 @@ h3 { font-size: 1.7rem; line-height: 1.15; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+
+/* "No clear spot" take-out example (Nov 29 2026) */
+.takeout { margin-top: 64px; }
+.takeout-h { font-size: clamp(1.6rem, 3vw, 2.2rem); line-height: 1.1; margin: 0 0 12px; }
+.takeout-lede { max-width: 46rem; color: var(--stone); margin: 0 0 28px; }
+.takeout-steps { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.takeout-steps figure { margin: 0; }
+.takeout-steps img { width: 100%; height: auto; border-radius: 14px; display: block; }
+.takeout-steps figcaption { font-size: 0.85rem; color: var(--stone); margin-top: 10px; }
+@media (max-width: 720px) {
+  .takeout-steps { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 72%; overflow-x: auto; scroll-snap-type: x mandatory; }
+  .takeout-steps li { scroll-snap-align: start; }
+}
