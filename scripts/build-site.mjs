@@ -11,7 +11,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { existsSync } from "node:fs";
-import { sampleRooms, strings, styleNotes } from "./site-src/strings.mjs";
+import { heroSamples, sampleRooms, strings, styleNotes } from "./site-src/strings.mjs";
 import { guides, roomNames, styleGuides, stylesHub } from "./site-src/guides.mjs";
 
 const here = dirname(fileURLToPath(import.meta.url));
@@ -74,6 +74,46 @@ const styleList = (lang) => {
 const roomPicker = (lang) => sampleRooms[lang].map((r, i) =>
   `<button type="button" class="room-chip" data-room="${r.id}" data-alt="${esc(r.alt)}" aria-pressed="${i === 0}">` +
   `<img src="/img/rooms/chip-${r.id}.webp" width="160" height="160" alt="" loading="lazy" decoding="async"><span>${esc(r.name)}</span></button>`).join("\n            ");
+
+// ---- hero comparison: the samples it plays through, as JSON in a data attribute (the CSP allows no inline script) ----
+const attr = (s) => esc(s).replace(/"/g, "&quot;");
+const heroData = (lang) => {
+  const s = strings[lang];
+  const item = (x) => {
+    const name = x.tree ? trees.find((t) => t.id === x.tree)?.[lang] : presets.find((p) => p.id === x.style)?.[lang];
+    if (!name) throw new Error(`heroSamples.${lang}: the app has no style ${x.tree || x.style}`);
+    if (!existsSync(join(out, x.img))) throw new Error(`heroSamples.${lang}: no file ${x.img}`);
+    const alt = x.altKey ? s[x.altKey] : x.alt;
+    if (!alt) throw new Error(`heroSamples.${lang}: no alt text for ${x.img}`);
+    return { name, tag: s.ba_after_tpl.replace("{style}", name), src: x.img, alt };
+  };
+  const h = heroSamples[lang];
+  if (h.xmas[0].img !== s.ba_after_xmas_img || h.rooms[0].img !== s.ba_after_img) {
+    throw new Error(`heroSamples.${lang}: the first entry must be the picture in the page markup`);
+  }
+  // rest: where the divider settles (percent from the left) once a design has been wiped in.
+  return attr(JSON.stringify({
+    xmas: { before: s.ba_before_xmas_img, beforeAlt: s.ba_before_xmas_alt, start: 28, rest: 20, items: h.xmas.map(item) },
+    rooms: { before: s.ba_before_img, beforeAlt: s.ba_before_alt, start: 50, rest: 26, items: h.rooms.map(item) },
+  }));
+};
+
+// ---- Christmas section: a string of lights along the top edge. Decoration only, drawn here so the bulbs sit on the wire. ----
+function garland() {
+  const W = 1440, SWAG = 180, TOP = 4, DROP = 44;
+  let wire = `M0 ${TOP}`;
+  const bulbs = [];
+  let n = 0;
+  for (let x = 0; x < W; x += SWAG) {
+    wire += ` Q${x + SWAG / 2} ${DROP} ${x + SWAG} ${TOP}`;
+    for (const t of [0.2, 0.4, 0.6, 0.8]) {
+      const bx = x + SWAG * t;
+      const by = (1 - t) * (1 - t) * TOP + 2 * (1 - t) * t * DROP + t * t * TOP;
+      bulbs.push(`<g class="bulb bulb-${n++ % 5}"><circle class="bulb-glow" cx="${bx}" cy="${(by + 5).toFixed(1)}" r="9"/><ellipse class="bulb-core" cx="${bx}" cy="${(by + 5).toFixed(1)}" rx="2.6" ry="3.6"/></g>`);
+    }
+  }
+  return `<svg class="garland" viewBox="0 0 ${W} 40" preserveAspectRatio="xMidYMin slice" aria-hidden="true" focusable="false"><path class="garland-wire" d="${wire}" fill="none"/>${bulbs.join("")}</svg>`;
+}
 
 // ---- tiny Markdown subset for the legal pages: h1, h2, paragraphs, - lists, tables, **bold**, _italic_ ----
 function inline(s) {
@@ -483,6 +523,7 @@ for (const lang of LANGS) {
   write(dir + "index.html", fill(indexTpl, {
     ...common(lang, "index"), style_list: styleList(lang), room_picker: roomPicker(lang), ...treeNames(lang),
     style_alt_tpl: esc(strings[lang].style_alt), style_count: String(presets.length),
+    hero_data: heroData(lang), garland: garland(),
     analytics, jsonld: ld(homeLd), footer_guides: footerGuides(lang), play_url: playUrl(lang === "en" ? "home" : "home_es"),
   }, "index"));
   pages.push({ path: pathFor(lang, "index"), alternates: { en: "/", es: "/es" } });

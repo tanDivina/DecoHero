@@ -118,7 +118,8 @@ h3 { font-size: 1.7rem; line-height: 1.15; }
 .section-head { display: grid; gap: 4px; }
 
 /* steps */
-.steps { display: grid; gap: 48px; margin-top: 44px; }
+.flow { margin-top: 44px; }
+.steps { display: grid; gap: 48px; }
 .step img { width: 100%; max-width: 360px; border-radius: 18px; border: 1px solid var(--line); background: var(--limewash); }
 .step-n, .style-n { display: block; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.18em; color: var(--brass); }
 .step-n { margin-top: 22px; }
@@ -136,7 +137,7 @@ h3 { font-size: 1.7rem; line-height: 1.15; }
 .room-chip:hover img { box-shadow: 0 0 0 3px var(--plaster), 0 0 0 4px var(--stone); }
 .room-chip[aria-pressed="true"] { color: var(--ink); font-weight: 600; }
 .room-chip[aria-pressed="true"] img { box-shadow: 0 0 0 3px var(--plaster), 0 0 0 5px var(--olive); transform: scale(1.04); }
-.styles .style img { transition: opacity 0.2s var(--ease); }
+.styles .style img { transition: opacity 0.35s var(--ease) calc(var(--i, 0) * 28ms), translate 0.6s var(--ease), box-shadow 0.6s var(--ease); }
 .styles.swapping .style img { opacity: 0.35; }
 @media (prefers-reduced-motion: reduce) { .room-chip img, .styles .style img { transition: none; } }
 .style img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 12px; background: var(--line); margin-bottom: 14px; }
@@ -144,8 +145,10 @@ h3 { font-size: 1.7rem; line-height: 1.15; }
 .style p { color: var(--stone); font-size: 0.97rem; margin-top: 6px; max-width: 24rem; }
 
 /* christmas mode */
-.section-xmas { background: var(--brass-wash); border-top: 1px solid #E2D3B6; }
-.trees { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 40px; }
+.section-xmas { position: relative; overflow: hidden; background: var(--brass-wash); border-top: 1px solid #E2D3B6; }
+.xmas-show { margin-top: 40px; }
+.trees { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.tree-btn { display: block; position: relative; width: 100%; padding: 0; border: 0; border-radius: 16px; background: none; color: inherit; font: inherit; text-align: left; }
 .tree { position: relative; }
 .tree img { width: 100%; aspect-ratio: 600 / 804; object-fit: cover; border-radius: 16px; background: var(--line); }
 .tree .ba-tag { top: 10px; left: 10px; max-width: calc(100% - 20px); }
@@ -312,13 +315,112 @@ h3 { font-size: 1.7rem; line-height: 1.15; }
   .ba { margin: 0 0 0 auto; }
   .section { padding: 112px 0; }
   .section-head { grid-template-columns: 1.2fr .8fr; align-items: end; gap: 48px; }
-  .steps { gap: 44px; margin-top: 56px; }
+  .flow { margin-top: 56px; }
+  .steps { gap: 44px; }
   .styles { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 48px 24px; margin-top: 36px; }
-  .trees { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; margin-top: 56px; }
+  .xmas-show { margin-top: 56px; }
+  .trees { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
   .packs { grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 52px; }
   .pricing-foot { grid-template-columns: 1fr auto; align-items: center; }
   .faq-in { grid-template-columns: .8fr 1.2fr; gap: 64px; }
   .waitlist-in { grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+}
+
+/* ---- lively home: the hero plays by itself, the steps play in a phone, the trees take turns ---- */
+
+/* hero: on small screens the picture comes right after the headline, before the paragraph and buttons */
+@media (max-width: 959px) {
+  .hero-in { gap: 0; }
+  .hero-text { display: contents; }
+  .hero-in > .ba { order: 1; margin-top: 26px; }
+  .hero-text > .lede, .hero-text > .cta-row, .hero-text > .hero-note { order: 2; }
+  .hero-text > .lede { margin-top: 26px; }
+}
+@media (max-width: 639px) {
+  .ba-portrait.ba-on .ba-stage { aspect-ratio: 1 / 1.08; }
+}
+.ba-handle { will-change: left; }
+.ba-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 44px; margin-top: 6px; }
+.ba-dots { display: flex; margin-left: -6px; }
+.ba-dot { padding: 20px 6px; border: 0; background: none; cursor: pointer; }
+.ba-dot span { display: block; width: 20px; height: 3px; border-radius: 3px; background: var(--line); transition: width .6s var(--ease), background-color .3s var(--ease); }
+.ba-dot:hover span { background: var(--stone); }
+.ba-dot[aria-pressed="true"] span { width: 44px; background: var(--olive); }
+.ba-play { display: grid; place-items: center; flex: none; width: 40px; height: 40px; padding: 0; border: 1px solid var(--line); border-radius: 50%; background: var(--plaster); color: var(--olive-deep); cursor: pointer; transition: border-color .25s var(--ease), background-color .25s var(--ease); }
+.ba-play:hover { border-color: var(--olive); background: var(--white); }
+.ba-play .ic-play, .ba-paused .ba-play .ic-pause { display: none; }
+.ba-paused .ba-play .ic-play { display: block; }
+.ba-bar + figcaption { margin-top: 4px; }
+
+/* panes that take turns: the new one fades in over the old one, so the stage never dips to its background */
+.flow-screen img, .tree-stage img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 0s linear .9s; }
+.flow-screen img.is-active, .tree-stage img.is-active { opacity: 1; z-index: 1; transition: opacity .9s var(--ease); }
+.cyc-bar { display: none; }
+
+/* how it works: one phone, three screens */
+.step-btn { padding: 0; border: 0; background: none; color: inherit; font: inherit; letter-spacing: inherit; text-align: left; cursor: inherit; }
+.flow-phone { width: min(300px, 78vw); margin: 0 auto 36px; padding: 10px; border-radius: 38px; background: var(--ink); box-shadow: 0 26px 54px rgba(28, 35, 33, .22); }
+.flow-screen { position: relative; aspect-ratio: 3 / 4; border-radius: 28px; overflow: hidden; background: var(--limewash); }
+.flow-on .step > img { display: none; }
+.flow-on .steps { grid-template-columns: 1fr; gap: 0; }
+.flow-on .step { position: relative; padding: 18px 0 20px 22px; border-left: 2px solid var(--line); cursor: pointer; }
+.flow-on .step > * { opacity: .55; transition: opacity .5s var(--ease); }
+.flow-on .step.is-active > *, .flow-on .step:hover > * { opacity: 1; }
+.flow-on .step-n { margin-top: 0; }
+.flow-on .step .cyc-bar { display: block; position: absolute; left: -2px; top: 0; width: 2px; height: 100%; background: var(--olive); opacity: 1; transform: scaleY(0); transform-origin: top; --cyc-from: scaleY(0); --cyc: 4.4s; }
+.flow-on .step.is-active .cyc-bar { transform: none; }
+
+/* Small screens: one caption under the phone at a time, with three short bars above it to show and pick the step.
+   The steps share one grid cell, so the section keeps its height while they take turns. With reduced motion
+   nothing advances by itself, so the plain list above stays. */
+@media (max-width: 959px) and (prefers-reduced-motion: no-preference) {
+  .flow-on .flow-phone { margin-bottom: 22px; }
+  .flow-on .step { grid-area: 1 / 1; padding: 40px 0 0; border-left: 0; text-align: center; pointer-events: none; cursor: default; }
+  .flow-on .step:nth-child(1) { --n: 0; }
+  .flow-on .step:nth-child(2) { --n: 1; }
+  .flow-on .step:nth-child(3) { --n: 2; }
+  .flow-on .step::before { content: ""; position: absolute; top: 0; left: calc(50% - 72px + var(--n) * 50px); width: 44px; height: 28px; background: linear-gradient(var(--line), var(--line)) center / 100% 2px no-repeat; pointer-events: auto; cursor: pointer; }
+  .flow-on .step .cyc-bar { top: 13px; left: calc(50% - 72px + var(--n) * 50px); width: 44px; height: 2px; transform: scaleX(0); transform-origin: left; --cyc-from: scaleX(0); }
+  .flow-on .step > :not(.cyc-bar), .flow-on .step:hover > :not(.cyc-bar) { opacity: 0; visibility: hidden; transition: opacity .45s var(--ease), visibility 0s linear .45s; }
+  .flow-on .step.is-active > :not(.cyc-bar) { opacity: 1; visibility: visible; transition: opacity .6s var(--ease) .2s; }
+  .flow-on .step p { margin-left: auto; margin-right: auto; }
+}
+
+/* christmas: one large picture, the tiles become its thumbnails */
+.tree-view { max-width: 440px; }
+.tree-stage { position: relative; aspect-ratio: 896 / 1200; border-radius: 22px; overflow: hidden; background: var(--line); box-shadow: 0 18px 40px rgba(28, 35, 33, .14); }
+.tree-view-tag { z-index: 2; }
+.xmas-show.on .trees { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; max-width: 440px; margin-top: 16px; }
+.xmas-show.on .tree-btn { display: flex; flex-direction: column; cursor: pointer; }
+.xmas-show.on .tree img { aspect-ratio: 1 / 1.12; border-radius: 12px; opacity: .7; transition: opacity .5s var(--ease); }
+.xmas-show.on .tree.is-active img, .xmas-show.on .tree-btn:hover img { opacity: 1; }
+.xmas-show.on .tree .ba-tag { order: 2; position: static; display: block; max-width: none; padding: 7px 0 0; border-radius: 0; background: none; color: var(--stone); font-size: 0.74rem; font-weight: 500; }
+.xmas-show.on .tree.is-active .ba-tag { color: var(--ink); font-weight: 600; }
+.xmas-show.on .cyc-bar { display: block; order: 1; height: 2px; margin-top: 8px; border-radius: 2px; background: var(--olive); transform: scaleX(0); transform-origin: left; --cyc-from: scaleX(0); --cyc: 3.6s; }
+.xmas-show.on .tree.is-active .cyc-bar { transform: none; }
+.xmas-show.on .sample-note { margin-top: 22px; }
+
+/* string of lights along the top of the Christmas section */
+.garland { position: absolute; top: 0; left: 0; width: 100%; height: 40px; overflow: visible; pointer-events: none; }
+.garland-wire { stroke: #C9B588; stroke-width: 1; }
+.bulb-core { fill: #D49A2E; }
+.bulb-glow { fill: #F0C35C; opacity: .3; }
+
+@media (min-width: 960px) {
+  .flow-on { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 104px; }
+  .flow-phone { width: 350px; margin: 0; padding: 12px; border-radius: 44px; }
+  .flow-screen { border-radius: 32px; }
+  .flow-on .steps { max-width: 31rem; }
+  .flow-on .step { padding: 24px 0 26px 32px; }
+  .xmas-show.on { display: grid; grid-template-columns: minmax(0, 440px) minmax(0, 1fr); align-items: center; gap: 88px; }
+  .xmas-show.on .trees { margin-top: 0; }
+  .xmas-show.on .pricing-foot { grid-template-columns: 1fr; margin-top: 30px; }
+}
+
+@media (hover: hover) {
+  .pack { transition: translate .5s var(--ease), box-shadow .5s var(--ease), border-color .5s var(--ease); }
+  .pack:hover { translate: 0 -4px; box-shadow: 0 16px 30px rgba(28, 35, 33, .08); border-color: #B9C0B6; }
+  .style:hover img { translate: 0 -4px; box-shadow: 0 14px 28px rgba(28, 35, 33, .14); }
 }
 
 /* motion: only when the visitor has not asked for less of it */
@@ -329,10 +431,21 @@ h3 { font-size: 1.7rem; line-height: 1.15; }
   .hero-text > :nth-child(4) { animation-delay: .24s; }
   .hero-text > :nth-child(5) { animation-delay: .32s; }
   .ba { animation-delay: .2s; }
-  @supports (animation-timeline: view()) {
-    .reveal { animation: rise linear both; animation-timeline: view(); animation-range: entry 0% entry 45%; }
-  }
+  /* reveal on scroll: site.js adds .reveal-on to <html> and .in to each part the first time it is seen */
+  .reveal-on .reveal { opacity: 0; transform: translateY(22px); transition: opacity .9s var(--ease), transform .9s var(--ease), translate .5s var(--ease), box-shadow .5s var(--ease), border-color .5s var(--ease); }
+  .reveal-on .reveal.in { opacity: 1; transform: none; }
+  /* the progress bar of the active step or tree is also its timer (site.js listens for the end) */
+  .is-active .cyc-bar { animation: cyc-fill var(--cyc, 4s) linear both paused; }
+  .cyc-playing .is-active .cyc-bar { animation-play-state: running; }
+  .cyc-manual .is-active .cyc-bar { animation: none; }
+  .bulb { animation: twinkle 5.2s ease-in-out infinite; }
+  .bulb-1 { animation-delay: -1.1s; }
+  .bulb-2 { animation-delay: -3.3s; }
+  .bulb-3 { animation-delay: -2.1s; }
+  .bulb-4 { animation-delay: -4.2s; }
 }
+@keyframes cyc-fill { from { transform: var(--cyc-from); } to { transform: none; } }
+@keyframes twinkle { 0%, 100% { opacity: 1; } 50% { opacity: .3; } }
 @keyframes rise { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
