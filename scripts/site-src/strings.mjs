@@ -84,6 +84,12 @@ export const strings = {
     hero_toggle_label: "Sample to compare",
     hero_toggle_rooms: "Rooms",
     hero_toggle_xmas: "Christmas",
+    // The hero plays through the samples in heroSamples (below) by itself: a wipe from the photo to each design.
+    ba_after_tpl: "After, {style}",
+    hero_dots_label: "Style shown",
+    hero_pause: "Pause the slideshow",
+    hero_play: "Play the slideshow",
+    flow_label: "The three steps in the app",
     ba_before_xmas_img: "/img/rooms/sala-panama-before.webp",
     ba_after_xmas_img: "/img/rooms/sala-panama-xmas-tropical.webp",
     ba_after_xmas: "After, {{tree_tropical}}",
@@ -231,6 +237,11 @@ export const strings = {
     hero_toggle_label: "Muestra para comparar",
     hero_toggle_rooms: "Espacios",
     hero_toggle_xmas: "Navidad",
+    ba_after_tpl: "Después, {style}",
+    hero_dots_label: "Estilo que se muestra",
+    hero_pause: "Pausar la presentación",
+    hero_play: "Reproducir la presentación",
+    flow_label: "Los tres pasos en la app",
     ba_before_xmas_img: "/img/rooms/sala-panama-before.webp",
     ba_after_xmas_img: "/img/rooms/sala-panama-xmas-tropical.webp",
     ba_after_xmas: "Después, {{tree_tropical}}",
@@ -350,4 +361,35 @@ export const sampleRooms = {
     { id: "living-room", name: "Apartamento", alt: "sala de apartamento" },
     { id: "bedroom", name: "Dormitorio", alt: "dormitorio" },
   ],
+};
+
+// Hero comparison: the designs it plays through, per sample. The first entry of each list is the one in
+// the page markup (ba_after_img / ba_after_xmas_img above), so it must stay first. Every picture is real
+// output: rooms from store/rooms/after, trees from store/xmas (see store/xmas/PICKS.md, all three are KEEP).
+// `style` is a STYLE_PRESETS id, `tree` a TREE_PRESETS id without the xmas- prefix; names come from the app.
+export const heroSamples = {
+  en: {
+    xmas: [
+      { tree: "tropical", img: "/img/rooms/sala-panama-xmas-tropical.webp", altKey: "ba_after_xmas_alt" },
+      { tree: "classic", img: "/img/rooms/sala-panama-xmas-classic.webp", alt: "The same room with a Christmas tree in Classic warmth style next to the sofas: red and gold baubles, warm lights, a star on top and gifts on a red tree skirt. Sofas, TV, windows and floor are unchanged" },
+      { tree: "nordic", img: "/img/rooms/sala-panama-xmas-nordic.webp", alt: "The same room with a slim Christmas tree in Nordic minimal style next to the sofas: pale ornaments, a basket base and two white gifts. Sofas, TV, windows and floor are unchanged" },
+    ],
+    rooms: [
+      { style: "japandi", img: "/img/rooms/living-room-japandi.webp", altKey: "ba_after_alt" },
+      { style: "mediterranean", img: "/img/rooms/living-room-mediterranean.webp", alt: "The same living room redesigned in Mediterranean style: cream sofa with blue and terracotta cushions, a blue armchair, terracotta floor tiles and a wrought-iron light, same window and walls" },
+      { style: "mid-century", img: "/img/rooms/living-room-mid-century.webp", alt: "The same living room redesigned in Mid-century style: teal sofa, leather lounge chair, a geometric rug in mustard and teal and a globe light, same window and walls" },
+    ],
+  },
+  es: {
+    xmas: [
+      { tree: "tropical", img: "/img/rooms/sala-panama-xmas-tropical.webp", altKey: "ba_after_xmas_alt" },
+      { tree: "classic", img: "/img/rooms/sala-panama-xmas-classic.webp", alt: "La misma sala con un árbol de Navidad en estilo Clásico cálido junto a los sofás: esferas rojas y doradas, luces cálidas, estrella en la punta y regalos sobre un pie de árbol rojo. Los sofás, el televisor, las ventanas y el piso no cambian" },
+      { tree: "nordic", img: "/img/rooms/sala-panama-xmas-nordic.webp", alt: "La misma sala con un árbol de Navidad esbelto en estilo Nórdico junto a los sofás: adornos claros, base de canasta y dos regalos blancos. Los sofás, el televisor, las ventanas y el piso no cambian" },
+    ],
+    rooms: [
+      { style: "coastal", img: "/img/rooms/sala-panama-coastal.webp", altKey: "ba_after_alt" },
+      { style: "japandi", img: "/img/rooms/sala-panama-japandi.webp", alt: "La misma sala rediseñada en estilo Japandi: sofás bajos de madera, mesa baja de madera, lámpara de papel y plantas, las mismas ventanas y el mismo piso" },
+      { style: "mid-century", img: "/img/rooms/sala-panama-mid-century.webp", alt: "La misma sala rediseñada en estilo Mid-century: sofá mostaza, mueble de nogal para el televisor, alfombra geométrica y lámparas de globo, las mismas ventanas y el mismo piso" },
+    ],
+  },
 };

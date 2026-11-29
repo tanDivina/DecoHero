@@ -75,7 +75,7 @@
           <p class="hero-note">{{hero_note_xmas}}</p>
         </div>
 
-        <figure class="ba ba-{{hero_shape}} ba-xmas" id="compare" data-start="xmas" data-rooms-before="{{ba_before_img}}" data-rooms-after="{{ba_after_img}}" data-rooms-before-alt="{{ba_before_alt}}" data-rooms-after-alt="{{ba_after_alt}}" data-rooms-tag="{{ba_after}}" data-xmas-before="{{ba_before_xmas_img}}" data-xmas-after="{{ba_after_xmas_img}}" data-xmas-before-alt="{{ba_before_xmas_alt}}" data-xmas-after-alt="{{ba_after_xmas_alt}}" data-xmas-tag="{{ba_after_xmas}}">
+        <figure class="ba ba-{{hero_shape}} ba-xmas" id="compare" data-start="xmas" data-samples="{{hero_data}}" data-pause="{{hero_pause}}" data-play="{{hero_play}}">
           <div class="ba-toggle" role="group" aria-label="{{hero_toggle_label}}">
             <button type="button" data-pair="xmas" aria-pressed="true">{{hero_toggle_xmas}}</button>
             <button type="button" data-pair="rooms" aria-pressed="false">{{hero_toggle_rooms}}</button>
@@ -86,13 +86,20 @@
               <span class="ba-tag">{{ba_before}}</span>
             </div>
             <div class="ba-pane ba-after">
-              <img src="{{ba_after_xmas_img}}" width="{{ba_w}}" height="{{ba_h}}" decoding="async" alt="{{ba_after_xmas_alt}}">
+              <img src="{{ba_after_xmas_img}}" width="{{ba_w}}" height="{{ba_h}}" fetchpriority="high" decoding="async" alt="{{ba_after_xmas_alt}}">
               <span class="ba-tag ba-tag-after">{{ba_after_xmas}}</span>
             </div>
             <span class="ba-handle" aria-hidden="true" hidden>
               <svg viewBox="0 0 24 24" width="22" height="22"><path d="M9.5 7.5 5 12l4.5 4.5M14.5 7.5 19 12l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </span>
             <input class="ba-range" type="range" min="0" max="100" step="1" value="28" aria-label="{{ba_slider}}" hidden>
+          </div>
+          <div class="ba-bar" hidden>
+            <div class="ba-dots" role="group" aria-label="{{hero_dots_label}}"></div>
+            <button type="button" class="ba-play" aria-label="{{hero_pause}}">
+              <svg class="ic-pause" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M5.5 3.5v9M10.5 3.5v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              <svg class="ic-play" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M5.5 3.6v8.8L12.2 8z" fill="currentColor" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>
+            </button>
           </div>
           <figcaption>{{sample_note}}</figcaption>
         </figure>
@@ -101,32 +108,45 @@
 
     <section class="section" id="how">
       <div class="wrap">
-        <p class="eyebrow">{{how_eyebrow}}</p>
-        <h2>{{how_h2}}</h2>
-        <ol class="steps">
-          <li class="step reveal">
-            <img src="{{step1_img}}" width="720" height="960" loading="lazy" decoding="async" alt="{{step1_alt}}">
-            <span class="step-n">01</span>
-            <h3>{{step1_h}}</h3>
-            <p>{{step1_p}}</p>
-          </li>
-          <li class="step reveal">
-            <img src="{{step2_img}}" width="720" height="960" loading="lazy" decoding="async" alt="{{step2_alt}}">
-            <span class="step-n">02</span>
-            <h3>{{step2_h}}</h3>
-            <p>{{step2_p}}</p>
-          </li>
-          <li class="step reveal">
-            <img src="{{step3_img}}" width="720" height="960" loading="lazy" decoding="async" alt="{{step3_alt}}">
-            <span class="step-n">03</span>
-            <h3>{{step3_h}}</h3>
-            <p>{{step3_p}}</p>
-          </li>
-        </ol>
+        <p class="eyebrow reveal">{{how_eyebrow}}</p>
+        <h2 class="reveal">{{how_h2}}</h2>
+        <div class="flow reveal" id="flow">
+          <figure class="flow-phone" aria-label="{{flow_label}}" hidden>
+            <div class="flow-screen">
+              <img src="{{step1_img}}" width="720" height="960" loading="lazy" decoding="async" alt="{{step1_alt}}">
+              <img src="{{step2_img}}" width="720" height="960" loading="lazy" decoding="async" alt="{{step2_alt}}">
+              <img src="{{step3_img}}" width="720" height="960" loading="lazy" decoding="async" alt="{{step3_alt}}">
+            </div>
+          </figure>
+          <ol class="steps">
+            <li class="step">
+              <img src="{{step1_img}}" width="720" height="960" loading="lazy" decoding="async" alt="{{step1_alt}}">
+              <span class="step-n">01</span>
+              <h3><button type="button" class="step-btn">{{step1_h}}</button></h3>
+              <p>{{step1_p}}</p>
+              <span class="cyc-bar" aria-hidden="true"></span>
+            </li>
+            <li class="step">
+              <img src="{{step2_img}}" width="720" height="960" loading="lazy" decoding="async" alt="{{step2_alt}}">
+              <span class="step-n">02</span>
+              <h3><button type="button" class="step-btn">{{step2_h}}</button></h3>
+              <p>{{step2_p}}</p>
+              <span class="cyc-bar" aria-hidden="true"></span>
+            </li>
+            <li class="step">
+              <img src="{{step3_img}}" width="720" height="960" loading="lazy" decoding="async" alt="{{step3_alt}}">
+              <span class="step-n">03</span>
+              <h3><button type="button" class="step-btn">{{step3_h}}</button></h3>
+              <p>{{step3_p}}</p>
+              <span class="cyc-bar" aria-hidden="true"></span>
+            </li>
+          </ol>
+        </div>
       </div>
     </section>
 
     <section class="section section-xmas" id="christmas">
+      {{garland}}
       <div class="wrap">
         <div class="section-head">
           <div>
@@ -135,24 +155,37 @@
           </div>
           <p class="section-sub">{{xmas_p}}</p>
         </div>
-        <ul class="trees" aria-label="{{xmas_examples}}">
-          <li class="tree reveal"><img src="/img/rooms/xmas-living-room-before.webp" width="600" height="804" loading="lazy" decoding="async" alt="{{xmas_before_alt}}"><span class="ba-tag">{{ba_before}}</span></li>
-          <li class="tree reveal"><img src="/img/rooms/xmas-living-room-classic.webp" width="600" height="804" loading="lazy" decoding="async" alt="{{xmas_classic_alt}}"><span class="ba-tag ba-tag-after">{{tree_classic}}</span></li>
-          <li class="tree reveal"><img src="/img/rooms/xmas-living-room-nordic.webp" width="600" height="804" loading="lazy" decoding="async" alt="{{xmas_nordic_alt}}"><span class="ba-tag ba-tag-after">{{tree_nordic}}</span></li>
-          <li class="tree reveal"><img src="/img/rooms/xmas-living-room-tropical.webp" width="600" height="804" loading="lazy" decoding="async" alt="{{xmas_tropical_alt}}"><span class="ba-tag ba-tag-after">{{tree_tropical}}</span></li>
-        </ul>
-        <p class="sample-note">{{sample_note}}</p>
-        <p class="guide-links">{{xmas_guides}}</p>
-        <div class="pricing-foot">
-          <ul class="fine">
-            <li>{{xmas_li1}}</li>
-            <li>{{xmas_li2}}</li>
-            <li>{{xmas_li3}}</li>
-            <li>{{xmas_note}}</li>
-          </ul>
-          <a class="btn" href="/app">{{xmas_cta}}
-            <svg class="arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </a>
+        <div class="xmas-show" id="tree-show">
+          <figure class="tree-view" hidden>
+            <div class="tree-stage">
+              <img src="/img/rooms/xmas-living-room-before.webp" srcset="/img/rooms/xmas-living-room-before.webp 600w, /img/rooms/xmas-living-room-before-lg.webp 896w" sizes="(min-width: 960px) 440px, 92vw" width="896" height="1200" loading="lazy" decoding="async" alt="{{xmas_before_alt}}">
+              <img src="/img/rooms/xmas-living-room-classic.webp" srcset="/img/rooms/xmas-living-room-classic.webp 600w, /img/rooms/xmas-living-room-classic-lg.webp 896w" sizes="(min-width: 960px) 440px, 92vw" width="896" height="1200" loading="lazy" decoding="async" alt="{{xmas_classic_alt}}">
+              <img src="/img/rooms/xmas-living-room-nordic.webp" srcset="/img/rooms/xmas-living-room-nordic.webp 600w, /img/rooms/xmas-living-room-nordic-lg.webp 896w" sizes="(min-width: 960px) 440px, 92vw" width="896" height="1200" loading="lazy" decoding="async" alt="{{xmas_nordic_alt}}">
+              <img src="/img/rooms/xmas-living-room-tropical.webp" srcset="/img/rooms/xmas-living-room-tropical.webp 600w, /img/rooms/xmas-living-room-tropical-lg.webp 896w" sizes="(min-width: 960px) 440px, 92vw" width="896" height="1200" loading="lazy" decoding="async" alt="{{xmas_tropical_alt}}">
+              <span class="ba-tag tree-view-tag"></span>
+            </div>
+          </figure>
+          <div class="xmas-side">
+            <ul class="trees" aria-label="{{xmas_examples}}">
+              <li class="tree reveal"><button type="button" class="tree-btn"><img src="/img/rooms/xmas-living-room-before.webp" srcset="/img/rooms/xmas-living-room-before-sm.webp 240w, /img/rooms/xmas-living-room-before.webp 600w" sizes="(min-width: 960px) 270px, 46vw" width="600" height="804" loading="lazy" decoding="async" alt="{{xmas_before_alt}}"><span class="ba-tag">{{ba_before}}</span><span class="cyc-bar" aria-hidden="true"></span></button></li>
+              <li class="tree reveal"><button type="button" class="tree-btn"><img src="/img/rooms/xmas-living-room-classic.webp" srcset="/img/rooms/xmas-living-room-classic-sm.webp 240w, /img/rooms/xmas-living-room-classic.webp 600w" sizes="(min-width: 960px) 270px, 46vw" width="600" height="804" loading="lazy" decoding="async" alt="{{xmas_classic_alt}}"><span class="ba-tag ba-tag-after">{{tree_classic}}</span><span class="cyc-bar" aria-hidden="true"></span></button></li>
+              <li class="tree reveal"><button type="button" class="tree-btn"><img src="/img/rooms/xmas-living-room-nordic.webp" srcset="/img/rooms/xmas-living-room-nordic-sm.webp 240w, /img/rooms/xmas-living-room-nordic.webp 600w" sizes="(min-width: 960px) 270px, 46vw" width="600" height="804" loading="lazy" decoding="async" alt="{{xmas_nordic_alt}}"><span class="ba-tag ba-tag-after">{{tree_nordic}}</span><span class="cyc-bar" aria-hidden="true"></span></button></li>
+              <li class="tree reveal"><button type="button" class="tree-btn"><img src="/img/rooms/xmas-living-room-tropical.webp" srcset="/img/rooms/xmas-living-room-tropical-sm.webp 240w, /img/rooms/xmas-living-room-tropical.webp 600w" sizes="(min-width: 960px) 270px, 46vw" width="600" height="804" loading="lazy" decoding="async" alt="{{xmas_tropical_alt}}"><span class="ba-tag ba-tag-after">{{tree_tropical}}</span><span class="cyc-bar" aria-hidden="true"></span></button></li>
+            </ul>
+            <p class="sample-note">{{sample_note}}</p>
+            <p class="guide-links">{{xmas_guides}}</p>
+            <div class="pricing-foot">
+              <ul class="fine">
+                <li>{{xmas_li1}}</li>
+                <li>{{xmas_li2}}</li>
+                <li>{{xmas_li3}}</li>
+                <li>{{xmas_note}}</li>
+              </ul>
+              <a class="btn" href="/app">{{xmas_cta}}
+                <svg class="arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </div>
         </div>
       </div>
     </section>

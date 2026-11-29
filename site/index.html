@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/site.css?v=2d1b03b294">
+  <link rel="stylesheet" href="/css/site.css?v=3f3c8b4fa7">
   <noscript><style>.ba-toggle { display: none; }</style></noscript>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-NMM8HF5KTY"></script>
   <script src="/js/ga.js?v=72dc3e07b2" data-ga="G-NMM8HF5KTY" defer></script>
@@ -76,7 +76,7 @@
           <p class="hero-note">Also redesigns any room in 12 interior styles. 1 free design when you sign in with Google.</p>
         </div>
 
-        <figure class="ba ba-portrait ba-xmas" id="compare" data-start="xmas" data-rooms-before="/img/rooms/living-room-before.webp" data-rooms-after="/img/rooms/living-room-japandi.webp" data-rooms-before-alt="Sample living room before: beige sofa, brown armchair, glass coffee table and a TV on a pine chest" data-rooms-after-alt="The same living room redesigned in Japandi style: low wooden sofa, round wooden table, paper lamp, same window and walls" data-rooms-tag="After, Japandi" data-xmas-before="/img/rooms/sala-panama-before.webp" data-xmas-after="/img/rooms/sala-panama-xmas-tropical.webp" data-xmas-before-alt="Sample living room in Panama before: brown sofas, tiled floor, barred windows, a ceiling fan and stacked plastic chairs next to the TV" data-xmas-after-alt="The same room with a Christmas tree in Tropical Christmas style where the stacked chairs stood: woven ornaments, a rattan star and a basket base. Sofas, TV, windows and floor are unchanged" data-xmas-tag="After, Tropical Christmas">
+        <figure class="ba ba-portrait ba-xmas" id="compare" data-start="xmas" data-samples="{&quot;xmas&quot;:{&quot;before&quot;:&quot;/img/rooms/sala-panama-before.webp&quot;,&quot;beforeAlt&quot;:&quot;Sample living room in Panama before: brown sofas, tiled floor, barred windows, a ceiling fan and stacked plastic chairs next to the TV&quot;,&quot;start&quot;:28,&quot;rest&quot;:20,&quot;items&quot;:[{&quot;name&quot;:&quot;Tropical Christmas&quot;,&quot;tag&quot;:&quot;After, Tropical Christmas&quot;,&quot;src&quot;:&quot;/img/rooms/sala-panama-xmas-tropical.webp&quot;,&quot;alt&quot;:&quot;The same room with a Christmas tree in Tropical Christmas style where the stacked chairs stood: woven ornaments, a rattan star and a basket base. Sofas, TV, windows and floor are unchanged&quot;},{&quot;name&quot;:&quot;Classic warmth&quot;,&quot;tag&quot;:&quot;After, Classic warmth&quot;,&quot;src&quot;:&quot;/img/rooms/sala-panama-xmas-classic.webp&quot;,&quot;alt&quot;:&quot;The same room with a Christmas tree in Classic warmth style next to the sofas: red and gold baubles, warm lights, a star on top and gifts on a red tree skirt. Sofas, TV, windows and floor are unchanged&quot;},{&quot;name&quot;:&quot;Nordic minimal&quot;,&quot;tag&quot;:&quot;After, Nordic minimal&quot;,&quot;src&quot;:&quot;/img/rooms/sala-panama-xmas-nordic.webp&quot;,&quot;alt&quot;:&quot;The same room with a slim Christmas tree in Nordic minimal style next to the sofas: pale ornaments, a basket base and two white gifts. Sofas, TV, windows and floor are unchanged&quot;}]},&quot;rooms&quot;:{&quot;before&quot;:&quot;/img/rooms/living-room-before.webp&quot;,&quot;beforeAlt&quot;:&quot;Sample living room before: beige sofa, brown armchair, glass coffee table and a TV on a pine chest&quot;,&quot;start&quot;:50,&quot;rest&quot;:26,&quot;items&quot;:[{&quot;name&quot;:&quot;Japandi&quot;,&quot;tag&quot;:&quot;After, Japandi&quot;,&quot;src&quot;:&quot;/img/rooms/living-room-japandi.webp&quot;,&quot;alt&quot;:&quot;The same living room redesigned in Japandi style: low wooden sofa, round wooden table, paper lamp, same window and walls&quot;},{&quot;name&quot;:&quot;Mediterranean&quot;,&quot;tag&quot;:&quot;After, Mediterranean&quot;,&quot;src&quot;:&quot;/img/rooms/living-room-mediterranean.webp&quot;,&quot;alt&quot;:&quot;The same living room redesigned in Mediterranean style: cream sofa with blue and terracotta cushions, a blue armchair, terracotta floor tiles and a wrought-iron light, same window and walls&quot;},{&quot;name&quot;:&quot;Mid-century&quot;,&quot;tag&quot;:&quot;After, Mid-century&quot;,&quot;src&quot;:&quot;/img/rooms/living-room-mid-century.webp&quot;,&quot;alt&quot;:&quot;The same living room redesigned in Mid-century style: teal sofa, leather lounge chair, a geometric rug in mustard and teal and a globe light, same window and walls&quot;}]}}" data-pause="Pause the slideshow" data-play="Play the slideshow">
           <div class="ba-toggle" role="group" aria-label="Sample to compare">
             <button type="button" data-pair="xmas" aria-pressed="true">Christmas</button>
             <button type="button" data-pair="rooms" aria-pressed="false">Rooms</button>
@@ -87,13 +87,20 @@
               <span class="ba-tag">Before</span>
             </div>
             <div class="ba-pane ba-after">
-              <img src="/img/rooms/sala-panama-xmas-tropical.webp" width="896" height="1200" decoding="async" alt="The same room with a Christmas tree in Tropical Christmas style where the stacked chairs stood: woven ornaments, a rattan star and a basket base. Sofas, TV, windows and floor are unchanged">
+              <img src="/img/rooms/sala-panama-xmas-tropical.webp" width="896" height="1200" fetchpriority="high" decoding="async" alt="The same room with a Christmas tree in Tropical Christmas style where the stacked chairs stood: woven ornaments, a rattan star and a basket base. Sofas, TV, windows and floor are unchanged">
               <span class="ba-tag ba-tag-after">After, Tropical Christmas</span>
             </div>
             <span class="ba-handle" aria-hidden="true" hidden>
               <svg viewBox="0 0 24 24" width="22" height="22"><path d="M9.5 7.5 5 12l4.5 4.5M14.5 7.5 19 12l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </span>
             <input class="ba-range" type="range" min="0" max="100" step="1" value="28" aria-label="Drag to compare before and after" hidden>
+          </div>
+          <div class="ba-bar" hidden>
+            <div class="ba-dots" role="group" aria-label="Style shown"></div>
+            <button type="button" class="ba-play" aria-label="Pause the slideshow">
+              <svg class="ic-pause" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M5.5 3.5v9M10.5 3.5v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              <svg class="ic-play" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M5.5 3.6v8.8L12.2 8z" fill="currentColor" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>
+            </button>
           </div>
           <figcaption>Sample rooms. Designs are AI-generated ideas, not exact products or measurements.</figcaption>
         </figure>
@@ -102,32 +109,45 @@
 
     <section class="section" id="how">
       <div class="wrap">
-        <p class="eyebrow">How it works</p>
-        <h2>Three steps from photo to redesign.</h2>
-        <ol class="steps">
-          <li class="step reveal">
-            <img src="/img/step-1-en.webp" width="720" height="960" loading="lazy" decoding="async" alt="DecoHero home screen with 20 credits and the Choose a photo button above the list of 12 styles">
-            <span class="step-n">01</span>
-            <h3>Photograph the room</h3>
-            <p>Take a photo or choose one you already have. Stand in a corner and shoot in daylight so the whole room is in frame.</p>
-          </li>
-          <li class="step reveal">
-            <img src="/img/step-2-en.webp" width="720" height="960" loading="lazy" decoding="async" alt="DecoHero with a photo of a living room loaded and three styles selected: Tropical modern, Japandi and Mediterranean">
-            <span class="step-n">02</span>
-            <h3>Pick up to four styles</h3>
-            <p>Choose from 12 interior styles. Each style you pick uses one credit and gives you one design.</p>
-          </li>
-          <li class="step reveal">
-            <img src="/img/step-3-en.webp" width="720" height="960" loading="lazy" decoding="async" alt="DecoHero results screen with a finished Mediterranean design of a sample terrace and the buttons Save and Share">
-            <span class="step-n">03</span>
-            <h3>Compare and keep</h3>
-            <p>Designs arrive one at a time. Press and hold a design to flip back to your original room, then save the ones you like.</p>
-          </li>
-        </ol>
+        <p class="eyebrow reveal">How it works</p>
+        <h2 class="reveal">Three steps from photo to redesign.</h2>
+        <div class="flow reveal" id="flow">
+          <figure class="flow-phone" aria-label="The three steps in the app" hidden>
+            <div class="flow-screen">
+              <img src="/img/step-1-en.webp" width="720" height="960" loading="lazy" decoding="async" alt="DecoHero home screen with 20 credits and the Choose a photo button above the list of 12 styles">
+              <img src="/img/step-2-en.webp" width="720" height="960" loading="lazy" decoding="async" alt="DecoHero with a photo of a living room loaded and three styles selected: Tropical modern, Japandi and Mediterranean">
+              <img src="/img/step-3-en.webp" width="720" height="960" loading="lazy" decoding="async" alt="DecoHero results screen with a finished Mediterranean design of a sample terrace and the buttons Save and Share">
+            </div>
+          </figure>
+          <ol class="steps">
+            <li class="step">
+              <img src="/img/step-1-en.webp" width="720" height="960" loading="lazy" decoding="async" alt="DecoHero home screen with 20 credits and the Choose a photo button above the list of 12 styles">
+              <span class="step-n">01</span>
+              <h3><button type="button" class="step-btn">Photograph the room</button></h3>
+              <p>Take a photo or choose one you already have. Stand in a corner and shoot in daylight so the whole room is in frame.</p>
+              <span class="cyc-bar" aria-hidden="true"></span>
+            </li>
+            <li class="step">
+              <img src="/img/step-2-en.webp" width="720" height="960" loading="lazy" decoding="async" alt="DecoHero with a photo of a living room loaded and three styles selected: Tropical modern, Japandi and Mediterranean">
+              <span class="step-n">02</span>
+              <h3><button type="button" class="step-btn">Pick up to four styles</button></h3>
+              <p>Choose from 12 interior styles. Each style you pick uses one credit and gives you one design.</p>
+              <span class="cyc-bar" aria-hidden="true"></span>
+            </li>
+            <li class="step">
+              <img src="/img/step-3-en.webp" width="720" height="960" loading="lazy" decoding="async" alt="DecoHero results screen with a finished Mediterranean design of a sample terrace and the buttons Save and Share">
+              <span class="step-n">03</span>
+              <h3><button type="button" class="step-btn">Compare and keep</button></h3>
+              <p>Designs arrive one at a time. Press and hold a design to flip back to your original room, then save the ones you like.</p>
+              <span class="cyc-bar" aria-hidden="true"></span>
+            </li>
+          </ol>
+        </div>
       </div>
     </section>
 
     <section class="section section-xmas" id="christmas">
+      <svg class="garland" viewBox="0 0 1440 40" preserveAspectRatio="xMidYMin slice" aria-hidden="true" focusable="false"><path class="garland-wire" d="M0 4 Q90 44 180 4 Q270 44 360 4 Q450 44 540 4 Q630 44 720 4 Q810 44 900 4 Q990 44 1080 4 Q1170 44 1260 4 Q1350 44 1440 4" fill="none"/><g class="bulb bulb-0"><circle class="bulb-glow" cx="36" cy="21.8" r="9"/><ellipse class="bulb-core" cx="36" cy="21.8" rx="2.6" ry="3.6"/></g><g class="bulb bulb-1"><circle class="bulb-glow" cx="72" cy="28.2" r="9"/><ellipse class="bulb-core" cx="72" cy="28.2" rx="2.6" ry="3.6"/></g><g class="bulb bulb-2"><circle class="bulb-glow" cx="108" cy="28.2" r="9"/><ellipse class="bulb-core" cx="108" cy="28.2" rx="2.6" ry="3.6"/></g><g class="bulb bulb-3"><circle class="bulb-glow" cx="144" cy="21.8" r="9"/><ellipse class="bulb-core" cx="144" cy="21.8" rx="2.6" ry="3.6"/></g><g class="bulb bulb-4"><circle class="bulb-glow" cx="216" cy="21.8" r="9"/><ellipse class="bulb-core" cx="216" cy="21.8" rx="2.6" ry="3.6"/></g><g class="bulb bulb-0"><circle class="bulb-glow" cx="252" cy="28.2" r="9"/><ellipse class="bulb-core" cx="252" cy="28.2" rx="2.6" ry="3.6"/></g><g class="bulb bulb-1"><circle class="bulb-glow" cx="288" cy="28.2" r="9"/><ellipse class="bulb-core" cx="288" cy="28.2" rx="2.6" ry="3.6"/></g><g class="bulb bulb-2"><circle class="bulb-glow" cx="324" cy="21.8" r="9"/><ellipse class="bulb-core" cx="324" cy="21.8" rx="2.6" ry="3.6"/></g><g class="bulb bulb-3"><circle class="bulb-glow" cx="396" cy="21.8" r="9"/><ellipse class="bulb-core" cx="396" cy="21.8" rx="2.6" ry="3.6"/></g><g class="bulb bulb-4"><circle class="bulb-glow" cx="432" cy="28.2" r="9"/><ellipse class="bulb-core" cx="432" cy="28.2" rx="2.6" ry="3.6"/></g><g class="bulb bulb-0"><circle class="bulb-glow" cx="468" cy="28.2" r="9"/><ellipse class="bulb-core" cx="468" cy="28.2" rx="2.6" ry="3.6"/></g><g class="bulb bulb-1"><circle class="bulb-glow" cx="504" cy="21.8" r="9"/><ellipse class="bulb-core" cx="504" cy="21.8" rx="2.6" ry="3.6"/></g><g class="bulb bulb-2"><circle class="bulb-glow" cx="576" cy="21.8" r="9"/><ellipse class="bulb-core" cx="576" cy="21.8" rx="2.6" ry="3.6"/></g><g class="bulb bulb-3"><circle class="bulb-glow" cx="612" cy="28.2" r="9"/><ellipse class="bulb-core" cx="612" cy="28.2" rx="2.6" ry="3.6"/></g><g class="bulb bulb-4"><circle class="bulb-glow" cx="648" cy="28.2" r="9"/><ellipse class="bulb-core" cx="648" cy="28.2" rx="2.6" ry="3.6"/></g><g class="bulb bulb-0"><circle class="bulb-glow" cx="684" cy="21.8" r="9"/><ellipse class="bulb-core" cx="684" cy="21.8" rx="2.6" ry="3.6"/></g><g class="bulb bulb-1"><circle class="bulb-glow" cx="756" cy="21.8" r="9"/><ellipse class="bulb-core" cx="756" cy="21.8" rx="2.6" ry="3.6"/></g><g class="bulb bulb-2"><circle class="bulb-glow" cx="792" cy="28.2" r="9"/><ellipse class="bulb-core" cx="792" cy="28.2" rx="2.6" ry="3.6"/></g><g class="bulb bulb-3"><circle class="bulb-glow" cx="828" cy="28.2" r="9"/><ellipse class="bulb-core" cx="828" cy="28.2" rx="2.6" ry="3.6"/></g><g class="bulb bulb-4"><circle class="bulb-glow" cx="864" cy="21.8" r="9"/><ellipse class="bulb-core" cx="864" cy="21.8" rx="2.6" ry="3.6"/></g><g class="bulb bulb-0"><circle class="bulb-glow" cx="936" cy="21.8" r="9"/><ellipse class="bulb-core" cx="936" cy="21.8" rx="2.6" ry="3.6"/></g><g class="bulb bulb-1"><circle class="bulb-glow" cx="972" cy="28.2" r="9"/><ellipse class="bulb-core" cx="972" cy="28.2" rx="2.6" ry="3.6"/></g><g class="bulb bulb-2"><circle class="bulb-glow" cx="1008" cy="28.2" r="9"/><ellipse class="bulb-core" cx="1008" cy="28.2" rx="2.6" ry="3.6"/></g><g class="bulb bulb-3"><circle class="bulb-glow" cx="1044" cy="21.8" r="9"/><ellipse class="bulb-core" cx="1044" cy="21.8" rx="2.6" ry="3.6"/></g><g class="bulb bulb-4"><circle class="bulb-glow" cx="1116" cy="21.8" r="9"/><ellipse class="bulb-core" cx="1116" cy="21.8" rx="2.6" ry="3.6"/></g><g class="bulb bulb-0"><circle class="bulb-glow" cx="1152" cy="28.2" r="9"/><ellipse class="bulb-core" cx="1152" cy="28.2" rx="2.6" ry="3.6"/></g><g class="bulb bulb-1"><circle class="bulb-glow" cx="1188" cy="28.2" r="9"/><ellipse class="bulb-core" cx="1188" cy="28.2" rx="2.6" ry="3.6"/></g><g class="bulb bulb-2"><circle class="bulb-glow" cx="1224" cy="21.8" r="9"/><ellipse class="bulb-core" cx="1224" cy="21.8" rx="2.6" ry="3.6"/></g><g class="bulb bulb-3"><circle class="bulb-glow" cx="1296" cy="21.8" r="9"/><ellipse class="bulb-core" cx="1296" cy="21.8" rx="2.6" ry="3.6"/></g><g class="bulb bulb-4"><circle class="bulb-glow" cx="1332" cy="28.2" r="9"/><ellipse class="bulb-core" cx="1332" cy="28.2" rx="2.6" ry="3.6"/></g><g class="bulb bulb-0"><circle class="bulb-glow" cx="1368" cy="28.2" r="9"/><ellipse class="bulb-core" cx="1368" cy="28.2" rx="2.6" ry="3.6"/></g><g class="bulb bulb-1"><circle class="bulb-glow" cx="1404" cy="21.8" r="9"/><ellipse class="bulb-core" cx="1404" cy="21.8" rx="2.6" ry="3.6"/></g></svg>
       <div class="wrap">
         <div class="section-head">
           <div>
@@ -136,24 +156,37 @@
           </div>
           <p class="section-sub">Switch to Christmas, add a photo of your room, and DecoHero adds one Christmas tree to it. The rest of the room stays in place. Pick up to four of six tree styles and compare them side by side.</p>
         </div>
-        <ul class="trees" aria-label="The same sample room with three tree styles">
-          <li class="tree reveal"><img src="/img/rooms/xmas-living-room-before.webp" width="600" height="804" loading="lazy" decoding="async" alt="Sample living room before: beige sofa, brown armchair, glass coffee table and a TV on a pine chest"><span class="ba-tag">Before</span></li>
-          <li class="tree reveal"><img src="/img/rooms/xmas-living-room-classic.webp" width="600" height="804" loading="lazy" decoding="async" alt="The same living room with a Christmas tree in Classic warmth style next to the sofa: red and gold baubles, warm lights, a star on top and wrapped gifts on a red tree skirt"><span class="ba-tag ba-tag-after">Classic warmth</span></li>
-          <li class="tree reveal"><img src="/img/rooms/xmas-living-room-nordic.webp" width="600" height="804" loading="lazy" decoding="async" alt="The same living room with a slim Christmas tree in Nordic minimal style between the sofa and the armchair: a few pale ornaments, a basket base and two white gifts"><span class="ba-tag ba-tag-after">Nordic minimal</span></li>
-          <li class="tree reveal"><img src="/img/rooms/xmas-living-room-tropical.webp" width="600" height="804" loading="lazy" decoding="async" alt="The same living room with a Christmas tree in Tropical Christmas style next to the sofa: woven and blush ornaments, a rattan star, a basket base and gifts wrapped with green leaves"><span class="ba-tag ba-tag-after">Tropical Christmas</span></li>
-        </ul>
-        <p class="sample-note">Sample rooms. Designs are AI-generated ideas, not exact products or measurements.</p>
-        <p class="guide-links">Guides: <a href="/christmas-tree-size-calculator">what size tree fits your ceiling</a> and <a href="/where-to-put-christmas-tree">where to put it</a>.</p>
-        <div class="pricing-foot">
-          <ul class="fine">
-            <li>Enter your ceiling height and the tallest tree that fits is selected, with room for the stand and the topper.</li>
-            <li>Tap the photo where the tree should go, or let DecoHero choose the spot.</li>
-            <li>Links to buy a real farm-cut tree, delivered in the US only. Some are affiliate links.</li>
-            <li>One tree design uses one credit. Tree sizes are estimates, so measure your ceiling before you order.</li>
-          </ul>
-          <a class="btn" href="/app">Try Christmas mode
-            <svg class="arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </a>
+        <div class="xmas-show" id="tree-show">
+          <figure class="tree-view" hidden>
+            <div class="tree-stage">
+              <img src="/img/rooms/xmas-living-room-before.webp" srcset="/img/rooms/xmas-living-room-before.webp 600w, /img/rooms/xmas-living-room-before-lg.webp 896w" sizes="(min-width: 960px) 440px, 92vw" width="896" height="1200" loading="lazy" decoding="async" alt="Sample living room before: beige sofa, brown armchair, glass coffee table and a TV on a pine chest">
+              <img src="/img/rooms/xmas-living-room-classic.webp" srcset="/img/rooms/xmas-living-room-classic.webp 600w, /img/rooms/xmas-living-room-classic-lg.webp 896w" sizes="(min-width: 960px) 440px, 92vw" width="896" height="1200" loading="lazy" decoding="async" alt="The same living room with a Christmas tree in Classic warmth style next to the sofa: red and gold baubles, warm lights, a star on top and wrapped gifts on a red tree skirt">
+              <img src="/img/rooms/xmas-living-room-nordic.webp" srcset="/img/rooms/xmas-living-room-nordic.webp 600w, /img/rooms/xmas-living-room-nordic-lg.webp 896w" sizes="(min-width: 960px) 440px, 92vw" width="896" height="1200" loading="lazy" decoding="async" alt="The same living room with a slim Christmas tree in Nordic minimal style between the sofa and the armchair: a few pale ornaments, a basket base and two white gifts">
+              <img src="/img/rooms/xmas-living-room-tropical.webp" srcset="/img/rooms/xmas-living-room-tropical.webp 600w, /img/rooms/xmas-living-room-tropical-lg.webp 896w" sizes="(min-width: 960px) 440px, 92vw" width="896" height="1200" loading="lazy" decoding="async" alt="The same living room with a Christmas tree in Tropical Christmas style next to the sofa: woven and blush ornaments, a rattan star, a basket base and gifts wrapped with green leaves">
+              <span class="ba-tag tree-view-tag"></span>
+            </div>
+          </figure>
+          <div class="xmas-side">
+            <ul class="trees" aria-label="The same sample room with three tree styles">
+              <li class="tree reveal"><button type="button" class="tree-btn"><img src="/img/rooms/xmas-living-room-before.webp" srcset="/img/rooms/xmas-living-room-before-sm.webp 240w, /img/rooms/xmas-living-room-before.webp 600w" sizes="(min-width: 960px) 270px, 46vw" width="600" height="804" loading="lazy" decoding="async" alt="Sample living room before: beige sofa, brown armchair, glass coffee table and a TV on a pine chest"><span class="ba-tag">Before</span><span class="cyc-bar" aria-hidden="true"></span></button></li>
+              <li class="tree reveal"><button type="button" class="tree-btn"><img src="/img/rooms/xmas-living-room-classic.webp" srcset="/img/rooms/xmas-living-room-classic-sm.webp 240w, /img/rooms/xmas-living-room-classic.webp 600w" sizes="(min-width: 960px) 270px, 46vw" width="600" height="804" loading="lazy" decoding="async" alt="The same living room with a Christmas tree in Classic warmth style next to the sofa: red and gold baubles, warm lights, a star on top and wrapped gifts on a red tree skirt"><span class="ba-tag ba-tag-after">Classic warmth</span><span class="cyc-bar" aria-hidden="true"></span></button></li>
+              <li class="tree reveal"><button type="button" class="tree-btn"><img src="/img/rooms/xmas-living-room-nordic.webp" srcset="/img/rooms/xmas-living-room-nordic-sm.webp 240w, /img/rooms/xmas-living-room-nordic.webp 600w" sizes="(min-width: 960px) 270px, 46vw" width="600" height="804" loading="lazy" decoding="async" alt="The same living room with a slim Christmas tree in Nordic minimal style between the sofa and the armchair: a few pale ornaments, a basket base and two white gifts"><span class="ba-tag ba-tag-after">Nordic minimal</span><span class="cyc-bar" aria-hidden="true"></span></button></li>
+              <li class="tree reveal"><button type="button" class="tree-btn"><img src="/img/rooms/xmas-living-room-tropical.webp" srcset="/img/rooms/xmas-living-room-tropical-sm.webp 240w, /img/rooms/xmas-living-room-tropical.webp 600w" sizes="(min-width: 960px) 270px, 46vw" width="600" height="804" loading="lazy" decoding="async" alt="The same living room with a Christmas tree in Tropical Christmas style next to the sofa: woven and blush ornaments, a rattan star, a basket base and gifts wrapped with green leaves"><span class="ba-tag ba-tag-after">Tropical Christmas</span><span class="cyc-bar" aria-hidden="true"></span></button></li>
+            </ul>
+            <p class="sample-note">Sample rooms. Designs are AI-generated ideas, not exact products or measurements.</p>
+            <p class="guide-links">Guides: <a href="/christmas-tree-size-calculator">what size tree fits your ceiling</a> and <a href="/where-to-put-christmas-tree">where to put it</a>.</p>
+            <div class="pricing-foot">
+              <ul class="fine">
+                <li>Enter your ceiling height and the tallest tree that fits is selected, with room for the stand and the topper.</li>
+                <li>Tap the photo where the tree should go, or let DecoHero choose the spot.</li>
+                <li>Links to buy a real farm-cut tree, delivered in the US only. Some are affiliate links.</li>
+                <li>One tree design uses one credit. Tree sizes are estimates, so measure your ceiling before you order.</li>
+              </ul>
+              <a class="btn" href="/app">Try Christmas mode
+                <svg class="arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -291,6 +324,6 @@
   </footer>
 
   <script src="https://hero-inbox-2026.web.app/inbox.js" defer></script>
-  <script src="/js/site.js?v=b1a4e0ff77" defer></script>
+  <script src="/js/site.js?v=184e28de47" defer></script>
 </body>
 </html>
