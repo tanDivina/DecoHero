@@ -112,10 +112,19 @@
         <h2 class="reveal">{{how_h2}}</h2>
         <div class="flow reveal" id="flow">
           <figure class="flow-phone" aria-label="{{flow_label}}" hidden>
-            <div class="flow-screen">
-              <img src="{{step1_img}}" width="720" height="960" loading="lazy" decoding="async" alt="{{step1_alt}}">
-              <img src="{{step2_img}}" width="720" height="960" loading="lazy" decoding="async" alt="{{step2_alt}}">
-              <img src="{{step3_img}}" width="720" height="960" loading="lazy" decoding="async" alt="{{step3_alt}}">
+            <div class="phone">
+              <div class="phone-screen">
+                <div class="phone-status" aria-hidden="true">
+                  <span class="phone-time">9:41</span>
+                  <span class="phone-cam"></span>
+                  <svg class="phone-icons" viewBox="0 0 40 12" aria-hidden="true"><path d="M0 11h9.5V1.5z"/><path d="M13 4.3c3.4-3.2 8.6-3.2 12 0L19 11z"/><rect x="29.5" y="1.8" width="7" height="9.2" rx="1.3"/><rect x="31.5" y=".5" width="3" height="1.8" rx=".5"/></svg>
+                </div>
+                <div class="flow-screen">
+                  <img src="/img/flow-1-{{lang}}.webp" width="720" height="1504" loading="lazy" decoding="async" alt="{{step1_alt}}">
+                  <img src="/img/flow-2-{{lang}}.webp" width="720" height="1504" loading="lazy" decoding="async" alt="{{step2_alt}}">
+                  <img src="/img/flow-3-{{lang}}.webp" width="720" height="1504" loading="lazy" decoding="async" alt="{{step3_alt}}">
+                </div>
+              </div>
             </div>
           </figure>
           <ol class="steps">
@@ -155,6 +164,25 @@
           </div>
           <p class="section-sub">{{xmas_p}}</p>
         </div>
+      </div>
+      <div class="xg" id="xmas-gallery">
+        <div class="wrap"><p class="rooms-label xg-h">{{xg_h}}</p></div>
+        <ul class="xg-track" aria-label="{{xg_label}}" tabindex="0">
+{{xmas_cards}}
+        </ul>
+        <div class="wrap xg-foot">
+          <div>
+            <p class="sample-note">{{sample_note}}</p>
+            <p class="sample-note xg-hint" hidden>{{xg_hint}}</p>
+          </div>
+          <div class="xg-nav" hidden>
+            <button type="button" class="xg-prev" aria-label="{{xg_prev}}"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M9.5 3.5 5 8l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <button type="button" class="xg-next" aria-label="{{xg_next}}"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M6.5 3.5 11 8l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+        </div>
+      </div>
+      <div class="wrap">
+        <p class="rooms-label xmas-show-h">{{xmas_examples}}</p>
         <div class="xmas-show" id="tree-show">
           <figure class="tree-view" hidden>
             <div class="tree-stage">
@@ -172,7 +200,6 @@
               <li class="tree reveal"><button type="button" class="tree-btn"><img src="/img/rooms/xmas-living-room-nordic.webp" srcset="/img/rooms/xmas-living-room-nordic-sm.webp 240w, /img/rooms/xmas-living-room-nordic.webp 600w" sizes="(min-width: 960px) 270px, 46vw" width="600" height="804" loading="lazy" decoding="async" alt="{{xmas_nordic_alt}}"><span class="ba-tag ba-tag-after">{{tree_nordic}}</span><span class="cyc-bar" aria-hidden="true"></span></button></li>
               <li class="tree reveal"><button type="button" class="tree-btn"><img src="/img/rooms/xmas-living-room-tropical.webp" srcset="/img/rooms/xmas-living-room-tropical-sm.webp 240w, /img/rooms/xmas-living-room-tropical.webp 600w" sizes="(min-width: 960px) 270px, 46vw" width="600" height="804" loading="lazy" decoding="async" alt="{{xmas_tropical_alt}}"><span class="ba-tag ba-tag-after">{{tree_tropical}}</span><span class="cyc-bar" aria-hidden="true"></span></button></li>
             </ul>
-            <p class="sample-note">{{sample_note}}</p>
             <p class="guide-links">{{xmas_guides}}</p>
             <div class="pricing-foot">
               <ul class="fine">
