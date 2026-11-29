@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/site.css?v=3f3c8b4fa7">
+  <link rel="stylesheet" href="/css/site.css?v=35a2588378">
   <noscript><style>.ba-toggle { display: none; }</style></noscript>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-NMM8HF5KTY"></script>
   <script src="/js/ga.js?v=72dc3e07b2" data-ga="G-NMM8HF5KTY" defer></script>
@@ -113,10 +113,19 @@
         <h2 class="reveal">Tres pasos, de la foto al rediseño.</h2>
         <div class="flow reveal" id="flow">
           <figure class="flow-phone" aria-label="Los tres pasos en la app" hidden>
-            <div class="flow-screen">
-              <img src="/img/step-1-es.webp" width="720" height="960" loading="lazy" decoding="async" alt="Pantalla de inicio de DecoHero con 20 créditos y el botón Elegir una foto sobre la lista de 12 estilos">
-              <img src="/img/step-2-es.webp" width="720" height="960" loading="lazy" decoding="async" alt="DecoHero con la foto de una sala cargada y tres estilos seleccionados: Tropical moderno, Japandi y Mediterráneo">
-              <img src="/img/step-3-es.webp" width="720" height="960" loading="lazy" decoding="async" alt="Pantalla de resultados de DecoHero con un diseño Mediterráneo terminado de una terraza de muestra y los botones Guardar y Compartir">
+            <div class="phone">
+              <div class="phone-screen">
+                <div class="phone-status" aria-hidden="true">
+                  <span class="phone-time">9:41</span>
+                  <span class="phone-cam"></span>
+                  <svg class="phone-icons" viewBox="0 0 40 12" aria-hidden="true"><path d="M0 11h9.5V1.5z"/><path d="M13 4.3c3.4-3.2 8.6-3.2 12 0L19 11z"/><rect x="29.5" y="1.8" width="7" height="9.2" rx="1.3"/><rect x="31.5" y=".5" width="3" height="1.8" rx=".5"/></svg>
+                </div>
+                <div class="flow-screen">
+                  <img src="/img/flow-1-es.webp" width="720" height="1504" loading="lazy" decoding="async" alt="Pantalla de inicio de DecoHero con 20 créditos y el botón Elegir una foto sobre la lista de 12 estilos">
+                  <img src="/img/flow-2-es.webp" width="720" height="1504" loading="lazy" decoding="async" alt="DecoHero con la foto de una sala cargada y tres estilos seleccionados: Tropical moderno, Japandi y Mediterráneo">
+                  <img src="/img/flow-3-es.webp" width="720" height="1504" loading="lazy" decoding="async" alt="Pantalla de resultados de DecoHero con un diseño Mediterráneo terminado de una terraza de muestra y los botones Guardar y Compartir">
+                </div>
+              </div>
             </div>
           </figure>
           <ol class="steps">
@@ -156,6 +165,36 @@
           </div>
           <p class="section-sub">Cambia a Navidad, agrega una foto de tu espacio y DecoHero le pone un árbol de Navidad. El resto del espacio se mantiene en su lugar. Elige hasta cuatro de seis estilos de árbol y compáralos.</p>
         </div>
+      </div>
+      <div class="xg" id="xmas-gallery">
+        <div class="wrap"><p class="rooms-label xg-h">Más espacios, antes y después</p></div>
+        <ul class="xg-track" aria-label="Espacios de muestra antes y después, con árbol de Navidad" tabindex="0">
+            <li class="xg-card xg-landscape"><button type="button" class="xg-flip"><img src="/img/xmas/studio-apartment-before.webp" width="1072" height="800" loading="lazy" decoding="async" alt="Espacio de muestra antes: estudio pequeño con sofá cama y cocineta"><img class="xg-after" src="/img/xmas/studio-apartment-nordic.webp" width="1072" height="800" loading="lazy" decoding="async" alt="El mismo espacio, estudio pequeño con sofá cama y cocineta, con un árbol de Navidad en estilo Nórdico"><span class="xg-line" aria-hidden="true"></span><span class="ba-tag xg-tag-before">Antes</span><span class="ba-tag ba-tag-after xg-tag-after">Nórdico</span></button><p class="xg-name">Estudio</p></li>
+            <li class="xg-card xg-landscape"><button type="button" class="xg-flip"><img src="/img/xmas/kids-room-before.webp" width="1072" height="800" loading="lazy" decoding="async" alt="Espacio de muestra antes: cuarto infantil con cama individual y librero"><img class="xg-after" src="/img/xmas/kids-room-winter.webp" width="1072" height="800" loading="lazy" decoding="async" alt="El mismo espacio, cuarto infantil con cama individual y librero, con un árbol de Navidad en estilo Invierno mágico"><span class="xg-line" aria-hidden="true"></span><span class="ba-tag xg-tag-before">Antes</span><span class="ba-tag ba-tag-after xg-tag-after">Invierno mágico</span></button><p class="xg-name">Cuarto infantil</p></li>
+            <li class="xg-card xg-portrait"><button type="button" class="xg-flip"><img src="/img/xmas/kitchen-before.webp" width="597" height="800" loading="lazy" decoding="async" alt="Espacio de muestra antes: cocina pequeña con gabinetes de madera y estufa blanca"><img class="xg-after" src="/img/xmas/kitchen-classic.webp" width="597" height="800" loading="lazy" decoding="async" alt="El mismo espacio, cocina pequeña con gabinetes de madera y estufa blanca, con un árbol de Navidad en estilo Clásico cálido"><span class="xg-line" aria-hidden="true"></span><span class="ba-tag xg-tag-before">Antes</span><span class="ba-tag ba-tag-after xg-tag-after">Clásico cálido</span></button><p class="xg-name">Cocina</p></li>
+            <li class="xg-card xg-landscape"><button type="button" class="xg-flip"><img src="/img/xmas/cabin-living-before.webp" width="1072" height="800" loading="lazy" decoding="async" alt="Espacio de muestra antes: sala de una cabaña de pino con estufa de leña y sofá de cuero"><img class="xg-after" src="/img/xmas/cabin-living-classic.webp" width="1072" height="800" loading="lazy" decoding="async" alt="El mismo espacio, sala de una cabaña de pino con estufa de leña y sofá de cuero, con un árbol de Navidad en estilo Clásico cálido"><span class="xg-line" aria-hidden="true"></span><span class="ba-tag xg-tag-before">Antes</span><span class="ba-tag ba-tag-after xg-tag-after">Clásico cálido</span></button><p class="xg-name">Cabaña</p></li>
+            <li class="xg-card xg-portrait"><button type="button" class="xg-flip"><img src="/img/xmas/loft-high-ceiling-before.webp" width="597" height="800" loading="lazy" decoding="async" alt="Espacio de muestra antes: loft de techo alto con pared de ladrillo y ventanales"><img class="xg-after" src="/img/xmas/loft-high-ceiling-winter.webp" width="597" height="800" loading="lazy" decoding="async" alt="El mismo espacio, loft de techo alto con pared de ladrillo y ventanales, con un árbol de Navidad en estilo Invierno mágico"><span class="xg-line" aria-hidden="true"></span><span class="ba-tag xg-tag-before">Antes</span><span class="ba-tag ba-tag-after xg-tag-after">Invierno mágico</span></button><p class="xg-name">Loft</p></li>
+            <li class="xg-card xg-landscape"><button type="button" class="xg-flip"><img src="/img/xmas/terrace-before.webp" width="1072" height="800" loading="lazy" decoding="async" alt="Espacio de muestra antes: terraza techada con sillas de plástico y jardín al fondo"><img class="xg-after" src="/img/xmas/terrace-tropical.webp" width="1072" height="800" loading="lazy" decoding="async" alt="El mismo espacio, terraza techada con sillas de plástico y jardín al fondo, con un árbol de Navidad en estilo Navidad tropical"><span class="xg-line" aria-hidden="true"></span><span class="ba-tag xg-tag-before">Antes</span><span class="ba-tag ba-tag-after xg-tag-after">Navidad tropical</span></button><p class="xg-name">Terraza</p></li>
+            <li class="xg-card xg-landscape"><button type="button" class="xg-flip"><img src="/img/xmas/apartamento-latam-before.webp" width="1072" height="800" loading="lazy" decoding="async" alt="Espacio de muestra antes: sala de un apartamento en torre con sofá gris y puerta al balcón"><img class="xg-after" src="/img/xmas/apartamento-latam-tropical.webp" width="1072" height="800" loading="lazy" decoding="async" alt="El mismo espacio, sala de un apartamento en torre con sofá gris y puerta al balcón, con un árbol de Navidad en estilo Navidad tropical"><span class="xg-line" aria-hidden="true"></span><span class="ba-tag xg-tag-before">Antes</span><span class="ba-tag ba-tag-after xg-tag-after">Navidad tropical</span></button><p class="xg-name">Apartamento en torre</p></li>
+            <li class="xg-card xg-portrait"><button type="button" class="xg-flip"><img src="/img/xmas/entry-stairs-before.webp" width="597" height="800" loading="lazy" decoding="async" alt="Espacio de muestra antes: recibidor angosto con escalera y zapatera"><img class="xg-after" src="/img/xmas/entry-stairs-tartan.webp" width="597" height="800" loading="lazy" decoding="async" alt="El mismo espacio, recibidor angosto con escalera y zapatera, con un árbol de Navidad en estilo Tartán clásico"><span class="xg-line" aria-hidden="true"></span><span class="ba-tag xg-tag-before">Antes</span><span class="ba-tag ba-tag-after xg-tag-after">Tartán clásico</span></button><p class="xg-name">Recibidor</p></li>
+            <li class="xg-card xg-landscape"><button type="button" class="xg-flip"><img src="/img/xmas/basement-den-before.webp" width="1072" height="800" loading="lazy" decoding="async" alt="Espacio de muestra antes: sótano de techo bajo con sofá azul y televisor"><img class="xg-after" src="/img/xmas/basement-den-coquette.webp" width="1072" height="800" loading="lazy" decoding="async" alt="El mismo espacio, sótano de techo bajo con sofá azul y televisor, con un árbol de Navidad en estilo Rosa coquette"><span class="xg-line" aria-hidden="true"></span><span class="ba-tag xg-tag-before">Antes</span><span class="ba-tag ba-tag-after xg-tag-after">Rosa coquette</span></button><p class="xg-name">Sótano</p></li>
+            <li class="xg-card xg-landscape"><button type="button" class="xg-flip"><img src="/img/xmas/sunroom-before.webp" width="1072" height="800" loading="lazy" decoding="async" alt="Espacio de muestra antes: solárium con sofá de ratán y ventanales al jardín"><img class="xg-after" src="/img/xmas/sunroom-nordic.webp" width="1072" height="800" loading="lazy" decoding="async" alt="El mismo espacio, solárium con sofá de ratán y ventanales al jardín, con un árbol de Navidad en estilo Nórdico"><span class="xg-line" aria-hidden="true"></span><span class="ba-tag xg-tag-before">Antes</span><span class="ba-tag ba-tag-after xg-tag-after">Nórdico</span></button><p class="xg-name">Solárium</p></li>
+            <li class="xg-card xg-landscape"><button type="button" class="xg-flip"><img src="/img/xmas/bedroom-before.webp" width="1072" height="800" loading="lazy" decoding="async" alt="Espacio de muestra antes: dormitorio sencillo con cama de metal y ventana"><img class="xg-after" src="/img/xmas/bedroom-nordic.webp" width="1072" height="800" loading="lazy" decoding="async" alt="El mismo espacio, dormitorio sencillo con cama de metal y ventana, con un árbol de Navidad en estilo Nórdico"><span class="xg-line" aria-hidden="true"></span><span class="ba-tag xg-tag-before">Antes</span><span class="ba-tag ba-tag-after xg-tag-after">Nórdico</span></button><p class="xg-name">Dormitorio</p></li>
+            <li class="xg-card xg-landscape"><button type="button" class="xg-flip"><img src="/img/rooms/sala-panama-before.webp" width="1200" height="896" loading="lazy" decoding="async" alt="Espacio de muestra antes: sala de una casa en Panamá con sofás marrones y ventanas con rejas"><img class="xg-after" src="/img/rooms/sala-panama-xmas-classic.webp" width="1200" height="896" loading="lazy" decoding="async" alt="El mismo espacio, sala de una casa en Panamá con sofás marrones y ventanas con rejas, con un árbol de Navidad en estilo Clásico cálido"><span class="xg-line" aria-hidden="true"></span><span class="ba-tag xg-tag-before">Antes</span><span class="ba-tag ba-tag-after xg-tag-after">Clásico cálido</span></button><p class="xg-name">Casa en Panamá</p></li>
+        </ul>
+        <div class="wrap xg-foot">
+          <div>
+            <p class="sample-note">Espacios de muestra. Los diseños son ideas generadas con IA, no productos ni medidas exactas.</p>
+            <p class="sample-note xg-hint" hidden>Toca una foto para alternar entre el antes y el después.</p>
+          </div>
+          <div class="xg-nav" hidden>
+            <button type="button" class="xg-prev" aria-label="Espacio anterior"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M9.5 3.5 5 8l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <button type="button" class="xg-next" aria-label="Espacio siguiente"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M6.5 3.5 11 8l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+        </div>
+      </div>
+      <div class="wrap">
+        <p class="rooms-label xmas-show-h">La misma sala de muestra con tres estilos de árbol</p>
         <div class="xmas-show" id="tree-show">
           <figure class="tree-view" hidden>
             <div class="tree-stage">
@@ -173,7 +212,6 @@
               <li class="tree reveal"><button type="button" class="tree-btn"><img src="/img/rooms/xmas-living-room-nordic.webp" srcset="/img/rooms/xmas-living-room-nordic-sm.webp 240w, /img/rooms/xmas-living-room-nordic.webp 600w" sizes="(min-width: 960px) 270px, 46vw" width="600" height="804" loading="lazy" decoding="async" alt="La misma sala con un árbol de Navidad delgado en estilo Nórdico entre el sofá y el sillón: pocos adornos claros, base de canasta y dos regalos blancos"><span class="ba-tag ba-tag-after">Nórdico</span><span class="cyc-bar" aria-hidden="true"></span></button></li>
               <li class="tree reveal"><button type="button" class="tree-btn"><img src="/img/rooms/xmas-living-room-tropical.webp" srcset="/img/rooms/xmas-living-room-tropical-sm.webp 240w, /img/rooms/xmas-living-room-tropical.webp 600w" sizes="(min-width: 960px) 270px, 46vw" width="600" height="804" loading="lazy" decoding="async" alt="La misma sala con un árbol de Navidad en estilo Navidad tropical junto al sofá: adornos tejidos y rosados, estrella de ratán, base de canasta y regalos envueltos con hojas verdes"><span class="ba-tag ba-tag-after">Navidad tropical</span><span class="cyc-bar" aria-hidden="true"></span></button></li>
             </ul>
-            <p class="sample-note">Espacios de muestra. Los diseños son ideas generadas con IA, no productos ni medidas exactas.</p>
             <p class="guide-links">Guías: <a href="/es/calculadora-arbol-de-navidad">de qué tamaño comprar el árbol</a> y <a href="/es/donde-poner-el-arbol-de-navidad">dónde ponerlo</a>.</p>
             <div class="pricing-foot">
               <ul class="fine">
@@ -322,6 +360,6 @@
   </footer>
 
   <script src="https://hero-inbox-2026.web.app/inbox.js" defer></script>
-  <script src="/js/site.js?v=184e28de47" defer></script>
+  <script src="/js/site.js?v=0799b30f3b" defer></script>
 </body>
 </html>

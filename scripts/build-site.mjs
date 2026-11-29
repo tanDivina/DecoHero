@@ -11,7 +11,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { existsSync } from "node:fs";
-import { heroSamples, sampleRooms, strings, styleNotes } from "./site-src/strings.mjs";
+import { heroSamples, sampleRooms, strings, styleNotes, xmasGallery } from "./site-src/strings.mjs";
 import { guides, roomNames, styleGuides, stylesHub } from "./site-src/guides.mjs";
 
 const here = dirname(fileURLToPath(import.meta.url));
@@ -96,6 +96,29 @@ const heroData = (lang) => {
     xmas: { before: s.ba_before_xmas_img, beforeAlt: s.ba_before_xmas_alt, start: 28, rest: 20, items: h.xmas.map(item) },
     rooms: { before: s.ba_before_img, beforeAlt: s.ba_before_alt, start: 50, rest: 26, items: h.rooms.map(item) },
   }));
+};
+
+// ---- Christmas room gallery: one card per sample room, the photo underneath and the tree design on top ----
+const xmasCards = (lang) => {
+  const s = strings[lang];
+  return xmasGallery.map((r) => {
+    const t = trees.find((x) => x.id === r.tree);
+    if (!t) throw new Error(`xmasGallery ${r.id}: the app has no tree style xmas-${r.tree}`);
+    const before = r.before || `/img/xmas/${r.id}-before.webp`;
+    const after = r.after || `/img/xmas/${r.id}-${r.tree}.webp`;
+    const b = webpSize(before), a = webpSize(after);
+    if (Math.abs(b.w / b.h - a.w / a.h) > 0.01) throw new Error(`xmasGallery ${r.id}: before and after differ in shape`);
+    if ((b.w > b.h ? "landscape" : "portrait") !== r.shape) throw new Error(`xmasGallery ${r.id}: shape is not ${r.shape}`);
+    const room = r[lang];
+    const bAlt = s.xg_before_alt.replace("{room}", room.alt);
+    const aAlt = s.xg_after_alt.replace("{room}", room.alt).replace("{style}", t[lang]);
+    return `            <li class="xg-card xg-${r.shape}"><button type="button" class="xg-flip">` +
+      `<img src="${before}" width="${b.w}" height="${b.h}" loading="lazy" decoding="async" alt="${attr(bAlt)}">` +
+      `<img class="xg-after" src="${after}" width="${a.w}" height="${a.h}" loading="lazy" decoding="async" alt="${attr(aAlt)}">` +
+      `<span class="xg-line" aria-hidden="true"></span>` +
+      `<span class="ba-tag xg-tag-before">${s.ba_before}</span><span class="ba-tag ba-tag-after xg-tag-after">${esc(t[lang])}</span>` +
+      `</button><p class="xg-name">${esc(room.name)}</p></li>`;
+  }).join("\n");
 };
 
 // ---- Christmas section: a string of lights along the top edge. Decoration only, drawn here so the bulbs sit on the wire. ----
@@ -524,7 +547,7 @@ for (const lang of LANGS) {
   write(dir + "index.html", fill(indexTpl, {
     ...common(lang, "index"), style_list: styleList(lang), room_picker: roomPicker(lang), ...treeNames(lang),
     style_alt_tpl: esc(strings[lang].style_alt), style_count: String(presets.length),
-    hero_data: heroData(lang), garland: garland(),
+    hero_data: heroData(lang), garland: garland(), xmas_cards: xmasCards(lang),
     analytics, jsonld: ld(homeLd), footer_guides: footerGuides(lang), play_url: playUrl(lang === "en" ? "home" : "home_es"),
   }, "index"));
   pages.push({ path: pathFor(lang, "index"), alternates: { en: "/", es: "/es" } });

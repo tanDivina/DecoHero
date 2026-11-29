@@ -359,8 +359,19 @@ h3 { font-size: 1.7rem; line-height: 1.15; }
 
 /* how it works: one phone, three screens */
 .step-btn { padding: 0; border: 0; background: none; color: inherit; font: inherit; letter-spacing: inherit; text-align: left; cursor: inherit; }
-.flow-phone { width: min(300px, 78vw); margin: 0 auto 36px; padding: 10px; border-radius: 38px; background: var(--ink); box-shadow: 0 26px 54px rgba(28, 35, 33, .22); }
-.flow-screen { position: relative; aspect-ratio: 3 / 4; border-radius: 28px; overflow: hidden; background: var(--limewash); }
+/* The phone is drawn here: metal rim, black bezel, punch-hole camera, power and volume keys, status bar.
+   The screen inside is a real capture of the app at 448 x 936 dp, under a 35 dp status bar (9:19.5 in all). */
+.flow-phone { width: min(240px, 64vw); margin: 0 auto 28px; }
+.phone { position: relative; padding: 8.5px; border-radius: 40px; background: linear-gradient(135deg, #9BA29C 0%, #474E49 16%, #1D2220 48%, #3D443F 80%, #A4ABA5 100%); box-shadow: 0 1px 2px rgba(0, 0, 0, .35), 0 30px 54px -16px rgba(28, 35, 33, .45), 0 54px 70px -44px rgba(28, 35, 33, .4); }
+.phone::before, .phone::after { content: ""; position: absolute; right: -2.5px; width: 3px; border-radius: 0 2px 2px 0; background: linear-gradient(90deg, #2A302D, #8F968F); }
+.phone::before { top: 21%; height: 7%; }
+.phone::after { top: 31%; height: 13%; }
+.phone-screen { position: relative; z-index: 1; overflow: hidden; border-radius: 32px; background: var(--limewash); box-shadow: 0 0 0 6px #0B0E0D; container-type: inline-size; }
+.phone-screen::after { content: ""; position: absolute; inset: 0; z-index: 3; background: linear-gradient(118deg, rgba(255, 255, 255, .16) 0%, rgba(255, 255, 255, 0) 24%); pointer-events: none; }
+.phone-status { position: relative; display: flex; align-items: center; justify-content: space-between; aspect-ratio: 448 / 35; padding: 0 7.5%; color: var(--ink); font: 600 10px/1 var(--sans); font-size: clamp(9px, 4.1cqw, 13px); letter-spacing: 0.01em; }
+.phone-cam { position: absolute; left: 50%; top: 50%; width: 4%; aspect-ratio: 1; border-radius: 50%; background: #0B0E0D; box-shadow: inset 0 0 0 1.5px #2D3330; transform: translate(-50%, -50%); }
+.phone-icons { width: auto; height: 62%; fill: currentColor; opacity: .82; }
+.flow-screen { position: relative; aspect-ratio: 448 / 936; overflow: hidden; background: var(--limewash); }
 .flow-on .step > img { display: none; }
 .flow-on .steps { grid-template-columns: 1fr; gap: 0; }
 .flow-on .step { position: relative; padding: 18px 0 20px 22px; border-left: 2px solid var(--line); cursor: pointer; }
@@ -374,7 +385,7 @@ h3 { font-size: 1.7rem; line-height: 1.15; }
    The steps share one grid cell, so the section keeps its height while they take turns. With reduced motion
    nothing advances by itself, so the plain list above stays. */
 @media (max-width: 959px) and (prefers-reduced-motion: no-preference) {
-  .flow-on .flow-phone { margin-bottom: 22px; }
+  .flow-on .flow-phone { margin-bottom: 26px; }
   .flow-on .step { grid-area: 1 / 1; padding: 40px 0 0; border-left: 0; text-align: center; pointer-events: none; cursor: default; }
   .flow-on .step:nth-child(1) { --n: 0; }
   .flow-on .step:nth-child(2) { --n: 1; }
@@ -400,6 +411,39 @@ h3 { font-size: 1.7rem; line-height: 1.15; }
 .xmas-show.on .tree.is-active .cyc-bar { transform: none; }
 .xmas-show.on .sample-note { margin-top: 22px; }
 
+/* christmas room gallery: a row of cards to swipe; each card flips between the photo and the tree design */
+.xg { --gh: min(420px, 64vw); --pad: max(var(--gutter), calc((100% - 1180px) / 2 + var(--gutter))); margin-top: 40px; }
+.xg-h { margin-bottom: 14px; }
+.xg-track { display: flex; gap: 14px; overflow-x: auto; padding: 4px var(--pad) 22px; scroll-padding-inline: var(--pad); scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain; }
+.xg-track::-webkit-scrollbar { display: none; }
+.xg-card { flex: none; scroll-snap-align: start; }
+.xg-flip { display: block; position: relative; height: var(--gh); padding: 0; border: 0; border-radius: 18px; overflow: hidden; background: var(--line); color: inherit; font: inherit; box-shadow: 0 12px 26px rgba(28, 35, 33, .13); }
+.xg-landscape .xg-flip { aspect-ratio: 1072 / 800; }
+.xg-portrait .xg-flip { aspect-ratio: 597 / 800; }
+.xg-flip img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.xg-name { margin-top: 12px; font-family: var(--serif); font-size: 1.35rem; line-height: 1.2; }
+.xg-tag-before, .xg-line { display: none; }
+.xg-foot { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.xg-foot .sample-note { margin-top: 0; }
+.xg-foot .xg-hint { margin-top: 4px; }
+.xg-nav { display: flex; gap: 8px; flex: none; }
+.xg-nav button { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 1px solid #D9C9A8; border-radius: 50%; background: var(--plaster); color: var(--olive-deep); cursor: pointer; transition: border-color .25s var(--ease), background-color .25s var(--ease), opacity .25s var(--ease); }
+.xg-nav button:hover { border-color: var(--olive); background: var(--white); }
+.xg-nav button[disabled] { opacity: .4; cursor: default; }
+/* with the script: the design is wiped in from the left over the photo */
+.xg-on .xg-flip { cursor: pointer; }
+.xg-on .xg-after { clip-path: inset(0 100% 0 0); transition: clip-path 1.5s cubic-bezier(.65, 0, .35, 1); }
+.xg-on .is-after .xg-after { clip-path: inset(0 0 0 0); }
+.xg-on .xg-line { display: block; position: absolute; top: 0; bottom: 0; left: 0; width: 2px; margin-left: -1px; background: var(--white); opacity: 0; transition: left 1.5s cubic-bezier(.65, 0, .35, 1), opacity .25s linear; }
+.xg-on .is-after .xg-line { left: 100%; }
+.xg-on .wiping .xg-line { opacity: 1; }
+.xg-on .xg-tag-before { display: block; transition: opacity .4s var(--ease) .5s; }
+.xg-on .xg-tag-after { left: auto; right: 12px; opacity: 0; transition: opacity .4s var(--ease); }
+.xg-on .is-after .xg-tag-before { opacity: 0; transition-delay: 0s; }
+.xg-on .is-after .xg-tag-after { opacity: 1; transition-delay: .9s; }
+.xmas-show-h { margin-top: 56px; }
+.xmas-show-h + .xmas-show { margin-top: 0; }
+
 /* string of lights along the top of the Christmas section */
 .garland { position: absolute; top: 0; left: 0; width: 100%; height: 40px; overflow: visible; pointer-events: none; }
 .garland-wire { stroke: #C9B588; stroke-width: 1; }
@@ -408,10 +452,14 @@ h3 { font-size: 1.7rem; line-height: 1.15; }
 
 @media (min-width: 960px) {
   .flow-on { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 104px; }
-  .flow-phone { width: 350px; margin: 0; padding: 12px; border-radius: 44px; }
-  .flow-screen { border-radius: 32px; }
+  .flow-phone { width: 312px; margin: 0; }
+  .phone { padding: 10px; border-radius: 48px; }
+  .phone-screen { border-radius: 39px; box-shadow: 0 0 0 7px #0B0E0D; }
   .flow-on .steps { max-width: 31rem; }
   .flow-on .step { padding: 24px 0 26px 32px; }
+  .xg { margin-top: 56px; }
+  .xg-track { gap: 20px; }
+  .xmas-show-h { margin-top: 72px; }
   .xmas-show.on { display: grid; grid-template-columns: minmax(0, 440px) minmax(0, 1fr); align-items: center; gap: 88px; }
   .xmas-show.on .trees { margin-top: 0; }
   .xmas-show.on .pricing-foot { grid-template-columns: 1fr; margin-top: 30px; }

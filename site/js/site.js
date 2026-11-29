@@ -248,6 +248,61 @@
     });
   }
 
+  // ---- Christmas room gallery: cards in a row you can swipe. Each card shows the photo first and wipes to
+  // the tree design the first time it is in view; a tap flips it back and forth. Without this script (and
+  // with reduced motion) every card simply shows the design. ----
+  var gallery = document.getElementById("xmas-gallery");
+  if (gallery) {
+    var track = gallery.querySelector(".xg-track");
+    var cards = gallery.querySelectorAll(".xg-card");
+    var nav = gallery.querySelector(".xg-nav");
+    var prev = gallery.querySelector(".xg-prev");
+    var next = gallery.querySelector(".xg-next");
+    var setCard = function (card, after) {
+      card.classList.toggle("is-after", after);
+      card.querySelector(".xg-flip").setAttribute("aria-pressed", String(after));
+    };
+    // The white divider line shows only while a card is wiping.
+    var wipe = function (card, after) {
+      card.classList.add("wiping");
+      clearTimeout(card.wipeTimer);
+      card.wipeTimer = setTimeout(function () { card.classList.remove("wiping"); }, 1350);
+      setCard(card, after);
+    };
+    gallery.classList.add("xg-on");
+    var wipeIn = !calm && "IntersectionObserver" in window;
+    var inView = wipeIn ? new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        var card = e.target;
+        inView.unobserve(card);
+        setTimeout(function () { if (!card.dataset.touched) wipe(card, true); }, 550);
+      });
+    }, { threshold: 0.6 }) : null;
+    each(cards, function (card) {
+      setCard(card, !wipeIn);
+      if (inView) inView.observe(card);
+      card.querySelector(".xg-flip").addEventListener("click", function () {
+        card.dataset.touched = "1";
+        wipe(card, !card.classList.contains("is-after"));
+      });
+    });
+    var ends = function () {
+      prev.disabled = track.scrollLeft < 8;
+      next.disabled = track.scrollLeft > track.scrollWidth - track.clientWidth - 8;
+    };
+    var slide = function (dir) {
+      track.scrollBy({ left: dir * Math.max(260, track.clientWidth * 0.7), behavior: calm ? "auto" : "smooth" });
+    };
+    prev.addEventListener("click", function () { slide(-1); });
+    next.addEventListener("click", function () { slide(1); });
+    track.addEventListener("scroll", ends, { passive: true });
+    window.addEventListener("resize", ends);
+    nav.hidden = false;
+    gallery.querySelector(".xg-hint").hidden = false;
+    ends();
+  }
+
   // ---- reveal on scroll: parts fade up once, the first time they come into view ----
   var reveals = document.querySelectorAll(".reveal");
   if (reveals.length && !calm && "IntersectionObserver" in window) {
