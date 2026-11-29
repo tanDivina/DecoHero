@@ -1,5 +1,5 @@
 # DecoHero Privacy Policy
-_Last updated: November 25, 2026_
+_Last updated: November 29, 2026_
 
 <!-- Repo note (not published). This file is the English source of https://deco.hero-apps.com/privacy:
      `node scripts/build-site.mjs` turns it into site/privacy.html. The Spanish source is
@@ -12,7 +12,7 @@ DecoHero is made by Divina Endeavors LLC (Hero Apps), United States, the data co
 This policy covers the DecoHero Android app, the DecoHero web app at https://deco.hero-apps.com/app and the website at https://deco.hero-apps.com.
 
 ## In short
-DecoHero has no ads, and we run no analytics or tracking of our own. To make a redesign, the app sends the room photo you choose to our server, which passes it to Google's Gemini API and sends the design back to your device. We do not store your photos or the designs. Our server does keep a small record so your credits work: your credit balance, your purchases, which styles you generated, any designs you reported, and, for the first 48 hours only, the IP address you first connected from. For Christmas designs it also keeps a small record for 7 days, so you can move the tree once for free. In Christmas mode the app shows links to stores, and some of them are affiliate links (section 7).
+DecoHero has no ads. The apps contain no analytics or tracking. The website at https://deco.hero-apps.com uses Google Analytics to count visits and clicks, without advertising features (section 6). To make a redesign, the app sends the room photo you choose to our server, which passes it to Google's Gemini API and sends the design back to your device. We do not store your photos or the designs. Our server does keep a small record so your credits work: your credit balance, your purchases, which styles you generated, any designs you reported, and, for the first 48 hours only, the IP address you first connected from. For Christmas designs it also keeps a small record for 7 days, so you can move the tree once for free. In Christmas mode the app shows links to stores, and some of them are affiliate links (section 7).
 
 - **Android app:** there are no accounts. The record is linked to a random install ID.
 - **Web app:** there are accounts. You sign in with Google through Firebase Authentication, and the record is linked to the user ID of that sign-in. Our server does not store your email address, name or profile picture; Firebase Authentication, a Google service, holds your Google email address and name.
@@ -73,11 +73,16 @@ The Android app has no sign-in. The web app uses Google sign-in through Firebase
 | Our cloud hosting provider | Everything our server receives, as our processor | Runs the DecoHero server and its database |
 | Vercel Inc. | The IP address, time and web address of each request for a page or file of the website or web app | Hosts the website and the web app's files |
 | Google Fonts (Google LLC) | Your IP address and browser details when the website loads its fonts | Serves the fonts used on the website |
+| Google Analytics (Google LLC) | On the website only: the pages you visit, the page you came from, device, browser, screen size and language, approximate location derived from your IP address, a random cookie ID, and clicks on the Google Play and web app links | Counts visits to the website and which pages lead to the apps (section 6) |
 
 Each provider processes data under its own terms: Google (https://policies.google.com/privacy), RevenueCat (https://www.revenuecat.com/privacy), Stripe (https://stripe.com/privacy), Vercel (https://vercel.com/legal/privacy-policy). We do not sell, rent or share personal data with anyone else.
 
-## 6. The Android waitlist on the website
-If you join the Android waitlist on https://deco.hero-apps.com, we store your email address, the language of the page, the page address and the time in our own inbox database (Cloud Firestore, a Google service). A notification with the same details is sent to our email through FormSubmit (https://formsubmit.co). We use your address only to tell you when the Android app is available. To be removed from the list, email support@hero-apps.com.
+## 6. The website: visitor statistics and the Android waitlist
+**Visitor statistics.** The website at https://deco.hero-apps.com (the home page, the guides and these legal pages) uses Google Analytics 4, a Google service, to count visits. It is not used in the web app at https://deco.hero-apps.com/app or in the Android app. When you open a page, Google Analytics receives the page address, the page you came from, your device type, browser, operating system, screen size and language, the time, and your IP address, from which Google works out an approximate location (country, region and city). Google Analytics does not log or store IP addresses. It also receives these events: a click on a Google Play link, a click into the web app, and a switch between the Christmas and Rooms pictures at the top of the home page, each with the page address and the page language. To tell repeat visits apart, it sets two first-party cookies, `_ga` and `_ga_NMM8HF5KTY`, which hold a random ID and expire after 2 years. We use the reports only to see how many people visit, which pages they read and which pages lead to the apps.
+
+We switched off Google signals and ad personalisation, so this data is not linked to your Google account and is not used for advertising, and we send Google Analytics no name, email address or user ID. Reports are kept for 14 months. Google processes the data under its own terms; see how Google uses data from sites that use its services (https://policies.google.com/technologies/partner-sites) and Google's privacy policy (https://policies.google.com/privacy). To stop it, block cookies for deco.hero-apps.com, use a content blocker, or install Google's opt-out browser add-on (https://tools.google.com/dlpage/gaoptout).
+
+**Android waitlist.** If you join the Android waitlist on https://deco.hero-apps.com, we store your email address, the language of the page, the page address and the time in our own inbox database (Cloud Firestore, a Google service). A notification with the same details is sent to our email through FormSubmit (https://formsubmit.co). We use your address only to tell you when the Android app is available. To be removed from the list, email support@hero-apps.com.
 
 ## 7. Shop links
 In Christmas mode the app shows links to stores, for example to buy a real tree from our partner Christmas Trees in the Mail (https://christmastreesinthemail.com). Some are affiliate links: if you buy after tapping one, we may earn a commission, and the app says so next to the link. A link opens in your browser or in the store's app. We do not send the store your photo, your designs or your ID; the link only carries a referral code that tells the store the visit came from DecoHero. What you do on the store's site is covered by that store's privacy policy. Some decor links go to Amazon. As an Amazon Associate we earn from qualifying purchases. Amazon may use cookies to see that a visit came from DecoHero.
@@ -98,12 +103,12 @@ The web app keeps a small amount of data in your browser's storage (local storag
 - your sign-in session, managed by Firebase Authentication, so you stay signed in;
 - app settings such as your language choice.
 
-During checkout, Stripe and RevenueCat may set their own cookies or browser storage to process the payment and prevent fraud. We set no advertising or analytics cookies on the website or in the web app. Signing out, or clearing the site data for deco.hero-apps.com in your browser, removes what the web app stored.
+During checkout, Stripe and RevenueCat may set their own cookies or browser storage to process the payment and prevent fraud. We set no advertising cookies. The website (not the web app) uses the two Google Analytics cookies described in section 6. Signing out, or clearing the site data for deco.hero-apps.com in your browser, removes what the web app stored.
 
 <!-- TODO(Dorien): once the web app is final, list the exact local storage keys here (check the built app in the browser's dev tools: Application > Storage) and confirm that nothing else is stored. -->
 
 ## 10. What we do not do
-- No advertising networks and no advertising ID. The only commercial links are the shop links in Christmas mode (section 7). We run no analytics and no crash reporting of our own, and the apps contain no advertising, analytics or crash reporting SDKs. The only third-party events are the technical checkout events the RevenueCat software sends to RevenueCat when you buy credits on the web (section 4).
+- No advertising networks and no advertising ID. The only commercial links are the shop links in Christmas mode (section 7). The apps contain no advertising, analytics or crash reporting SDKs, and the web app runs no analytics. The website uses Google Analytics without advertising features (section 6). The only third-party events are the technical checkout events the RevenueCat software sends to RevenueCat when you buy credits on the web (section 4).
 - No selling of personal data, and no use of your photos to train AI models.
 - Android app: no accounts, passwords or sign-in.
 - Web app: no passwords of our own. Sign-in is handled by Google, and our server stores no email address, name or profile picture.

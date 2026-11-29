@@ -186,9 +186,10 @@ const legalSrc = {
 // ---- SEO: analytics, Play links, structured data, guide pages, sitemap ----
 
 // GA4 measurement ID for deco.hero-apps.com. Empty = no analytics tag on any page.
-// TODO(Dorien): create a GA4 property with a web stream for https://deco.hero-apps.com (the weekly traffic
-// report finds it by that URL), paste the G-... ID here, add analytics to the privacy policy, rebuild.
-const GA4_ID = "";
+// Property "DecoHero web" (properties/566199261) in the "Dorien's Websites" account, web stream for
+// https://deco.hero-apps.com, so the weekly traffic report finds it by that URL. Google signals off.
+// Events (play_click, app_click, hero_toggle) are sent by site/js/ga.js; the privacy policy (section 6) covers it.
+const GA4_ID = "G-NMM8HF5KTY";
 const LASTMOD = "2026-11-19";
 const PLAY_ID = "com.heroapps.decohero";
 
