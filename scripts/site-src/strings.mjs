@@ -420,8 +420,8 @@ export const heroSamples = {
 export const xmasGallery = [
   // Nov 29 2026: only rooms where the tree stands where a person would put one (a corner or against a wall),
   // never in the middle of the floor, in front of a TV or desk, in a walkway or crowding seats. Dropped for that
-  // reason: kitchen, kids room, cabin, loft, entry hall, studio, home office, Panama house classic (old spot).
-  { id: "apartamento-latam", tree: "classic", shape: "landscape",
+  // reason: kitchen, entry hall, studio, home office, terrace (no spot passes); cabin, kids room and loft use corner re-renders.
+  { id: "apartamento-latam", tree: "tropical", shape: "landscape",
     en: { name: "High-rise apartment", alt: "high-rise apartment living room with a grey sofa and a balcony door" },
     es: { name: "Apartamento en torre", alt: "sala de un apartamento en torre con sofá gris y puerta al balcón" } },
   { id: "dining-room", tree: "classic", shape: "landscape",
@@ -430,13 +430,19 @@ export const xmasGallery = [
   { id: "sunroom", tree: "nordic", shape: "landscape",
     en: { name: "Sunroom", alt: "sunroom with a rattan sofa and garden windows" },
     es: { name: "Solárium", alt: "solárium con sofá de ratán y ventanales al jardín" } },
-  { id: "terrace", tree: "tropical", shape: "landscape",
-    en: { name: "Terrace", alt: "covered terrace with plastic chairs and a garden behind" },
-    es: { name: "Terraza", alt: "terraza techada con sillas de plástico y jardín al fondo" } },
   { id: "basement-den", tree: "coquette", shape: "landscape",
     en: { name: "Basement den", alt: "basement den with a low ceiling, a blue sofa and a TV" },
     es: { name: "Sótano", alt: "sótano de techo bajo con sofá azul y televisor" } },
   { id: "bedroom", tree: "nordic", shape: "landscape",
     en: { name: "Bedroom", alt: "plain bedroom with a metal bed frame and a window" },
     es: { name: "Dormitorio", alt: "dormitorio sencillo con cama de metal y ventana" } },
+  { id: "cabin-living", tree: "classic", shape: "landscape",
+    en: { name: "Cabin", alt: "pine cabin living room with a wood stove and a leather sofa" },
+    es: { name: "Cabaña", alt: "sala de una cabaña de pino con estufa de leña y sofá de cuero" } },
+  { id: "kids-room", tree: "classic", shape: "landscape",
+    en: { name: "Kids' room", alt: "child's bedroom with a single bed and a bookshelf" },
+    es: { name: "Cuarto infantil", alt: "cuarto infantil con cama individual y librero" } },
+  { id: "loft-high-ceiling", tree: "winter", shape: "portrait",
+    en: { name: "Loft", alt: "loft with a high ceiling, a brick wall and factory windows" },
+    es: { name: "Loft", alt: "loft de techo alto con pared de ladrillo y ventanales" } },
 ];
