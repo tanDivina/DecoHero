@@ -513,3 +513,4 @@ h3 { font-size: 1.7rem; line-height: 1.15; }
   .takeout-steps { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 72%; overflow-x: auto; scroll-snap-type: x mandatory; }
   .takeout-steps li { scroll-snap-align: start; }
 }
+@media (max-width: 720px) { .decor-steps { grid-auto-columns: 86%; } }
