@@ -95,7 +95,7 @@ h3 { font-size: 1.7rem; line-height: 1.15; }
 .ba-toggle button:hover { color: var(--ink); }
 .ba-toggle button[aria-pressed="true"] { background: var(--ink); color: var(--plaster); }
 /* The Christmas sample is landscape. In the portrait stage it is cropped around the tree. */
-.ba-portrait.ba-xmas .ba-pane img { object-position: 42% 50%; }
+.ba-portrait.ba-xmas .ba-pane img { object-position: 4% 50%; }
 .ba figcaption, .sample-note { font-size: 0.85rem; color: var(--stone); margin-top: 14px; }
 .sample-note { margin-top: 28px; }
 .ba-on .ba-stage { display: block; --pos: 50%; }

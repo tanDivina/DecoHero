@@ -91,9 +91,10 @@ const heroData = (lang) => {
   if (h.xmas[0].img !== s.ba_after_xmas_img || h.rooms[0].img !== s.ba_after_img) {
     throw new Error(`heroSamples.${lang}: the first entry must be the picture in the page markup`);
   }
+  // xmas: the sample tree stands in the left corner (Nov 29), so the divider rests near the left edge.
   // rest: where the divider settles (percent from the left) once a design has been wiped in.
   return attr(JSON.stringify({
-    xmas: { before: s.ba_before_xmas_img, beforeAlt: s.ba_before_xmas_alt, start: 28, rest: 20, items: h.xmas.map(item) },
+    xmas: { before: s.ba_before_xmas_img, beforeAlt: s.ba_before_xmas_alt, start: 6, rest: 4, items: h.xmas.map(item) },
     rooms: { before: s.ba_before_img, beforeAlt: s.ba_before_alt, start: 50, rest: 26, items: h.rooms.map(item) },
   }));
 };
