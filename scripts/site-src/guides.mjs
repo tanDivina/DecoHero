@@ -10,10 +10,10 @@
 //   h.sizeTable()                         the ceiling chart for this page's language
 //   h.styleCards(ids?)                    cards linking to style pages (EN)
 
-const XMAS_BEFORE_ALT = "Sample apartment living room before: beige sofa, brown armchair, glass coffee table, a TV on a pine chest and a window with curtains";
+const XMAS_BEFORE_ALT = "Sample basement den before: a blue sectional sofa, a TV on a low cabinet, a treadmill and an empty corner";
 const SALA_BEFORE_ALT = "Sample living room in a Panama house before: two brown sofas, tiled floor, tall barred windows and stacked plastic chairs next to the TV";
 const SALA_BEFORE_ALT_ES = "Sala de muestra en una casa de Panamá antes: dos sofás marrones, piso de baldosa, ventanas altas con rejas y sillas plásticas apiladas junto al televisor";
-const XMAS_BEFORE_ALT_ES = "Sala de apartamento de muestra antes: sofá beige, sillón marrón, mesa de centro de vidrio, televisor sobre una cómoda de pino y una ventana con cortinas";
+const XMAS_BEFORE_ALT_ES = "Sótano de muestra antes: sofá seccional azul, televisor sobre un mueble bajo, una caminadora y una esquina vacía";
 
 export const guides = [
   // ------------------------------------------------------------------ tree size calculator (EN)
@@ -52,7 +52,7 @@ ${h.sizeTable()}
   <p>Measure from the floor to the ceiling at the spot where the tree will stand, with a tape measure or a laser measure. Older homes and rooms with beams or a sloped ceiling are often lower in one corner than in the middle of the room.</p>
   <h2 id="see-it">See the size in your own room</h2>
   <p>A number on a chart is hard to picture. In DecoHero's Christmas mode you enter your ceiling height and add a photo of your room. The app picks the tallest tree that leaves 12 in under the ceiling, and draws that tree into your photo at that height. You can tap where it should stand and compare up to four decorating styles. Tree sizes in the picture are estimates, so measure before you order.</p>
-  ${h.pair("/img/rooms/xmas-living-room-before.webp", "/img/rooms/xmas-living-room-classic.webp", XMAS_BEFORE_ALT, "The same living room with a Christmas tree in Classic warmth style between the sofa and the armchair: red and gold baubles, warm lights, a star on top and gifts on a red tree skirt", "After, Classic warmth", "Sample room. Designs are AI-generated ideas, not exact products or measurements.")}
+  ${h.pair("/img/rooms/xmas-living-room-before.webp", "/img/rooms/xmas-living-room-classic.webp", XMAS_BEFORE_ALT, "The same basement with a Christmas tree in Classic warmth style in the empty corner, clear of the sofa: red and gold baubles, warm lights and gifts on a red tree skirt", "After, Classic warmth", "Sample room. Designs are AI-generated ideas, not exact products or measurements.")}
 </section>`,
     faq: [
       ["What size Christmas tree for an 8 foot ceiling?", "A 7 ft tree. That leaves 12 inches for the stand and the topper."],
@@ -99,7 +99,7 @@ ${h.sizeTable()}
   <p>La NFPA, la asociación de prevención de incendios de Estados Unidos, recomienda dejar al menos 90 cm (3 pies) entre el árbol y cualquier fuente de calor: estufas, calentadores, velas o lámparas que se calientan. Un árbol natural necesita agua en la base todos los días.</p>
   <h2 id="en-tu-sala">Míralo en tu propia sala</h2>
   <p>En el modo Navidad de DecoHero escribes la altura de tu techo y subes una foto de tu sala. La app elige el árbol más alto que deja 30 cm libres y lo dibuja en tu foto a esa altura. Puedes tocar el lugar donde lo quieres y comparar hasta cuatro estilos de decoración. El tamaño en la imagen es una estimación: mide antes de comprar.</p>
-  ${h.pair("/img/rooms/sala-panama-before.webp", "/img/rooms/sala-panama-xmas-tropical.webp", SALA_BEFORE_ALT_ES, "La misma sala con un árbol de Navidad estilo Navidad tropical donde estaban las sillas apiladas: adornos tejidos, estrella de ratán y base de cesta. Sofás, televisor, ventanas y piso sin cambios", "Después, Navidad tropical", "Sala de muestra. Los diseños son ideas generadas con IA, no productos ni medidas exactas.")}
+  ${h.pair("/img/rooms/sala-panama-before.webp", "/img/rooms/sala-panama-xmas-nordic.webp", SALA_BEFORE_ALT_ES, "La misma sala con un árbol de Navidad en estilo Nórdico en la esquina libre junto a la ventana, sin tapar el televisor ni los sofás: adornos claros y base de canasta", "Después, Nórdico", "Sala de muestra. Los diseños son ideas generadas con IA, no productos ni medidas exactas.")}
 </section>`,
     faq: [
       ["¿Qué tamaño de árbol para un techo de 2,40 m?", "Hasta 2,10 m. Un árbol de 6,5 pies (1,98 m) cabe con margen."],
@@ -138,10 +138,9 @@ ${h.sizeTable()}
   <p>A corner takes up the least usable floor, hides the cable, and leaves the room's main paths alone. It also suits homes with toddlers or pets, because there are only two open sides to guard. If the corner is next to a door, use another corner: a tree that blocks a door swing gets knocked every time someone comes in.</p>
   <h2 id="window">Next to a window, or in front of it</h2>
   <p>A tree in a window is seen from the street. The trade-offs are less daylight, curtains you can't close, and in many homes a radiator under the window, which is too close to a real tree. Standing the tree beside the window instead keeps most of the light and still shows the lights from outside.</p>
-  ${h.pair("/img/rooms/xmas-living-room-before.webp", "/img/rooms/xmas-living-room-tropical.webp", XMAS_BEFORE_ALT, "The same living room with a Christmas tree in Tropical Christmas style in the gap between the sofa and the armchair, by the window: woven and blush ornaments, a rattan star and a basket base", "After, Tropical Christmas", "Sample apartment: the tree uses the gap between the sofa and the armchair, by the window. AI-generated ideas, not exact products or measurements.")}
+  ${h.pair("/img/rooms/sala-panama-before.webp", "/img/rooms/sala-panama-xmas-nordic.webp", SALA_BEFORE_ALT, "The same room with a Christmas tree in Nordic minimal style beside the window, in an empty corner clear of the TV and the sofas: pale ornaments and a basket base", "After, Nordic minimal", "Sample room in Panama: the tree stands beside the window in an empty corner. AI-generated ideas, not exact products or measurements.")}
   <h2 id="small-living-room">In a small living room, swap out a piece of furniture</h2>
-  <p>In a small room the easiest floor to find is under something you can live without for a month: an armchair, a side table, a plant stand, a stack of extra chairs. Move it to a bedroom or storage and give the tree its spot. In the sample below the tree stands where a stack of plastic chairs used to be, and the rest of the room is unchanged.</p>
-  ${h.pair("/img/rooms/sala-panama-before.webp", "/img/rooms/sala-panama-xmas-tropical.webp", SALA_BEFORE_ALT, "The same room with a Christmas tree in Tropical Christmas style where the stacked chairs stood: woven ornaments, a rattan star and a basket base. Sofas, TV, windows and floor are unchanged", "After, Tropical Christmas", "Sample room in Panama. AI-generated ideas, not exact products or measurements.")}
+  <p>In a small room the easiest floor to find is under something you can live without for a month: an armchair, a side table, a plant stand, a stack of extra chairs. Move it to a bedroom or storage and give the tree its spot.</p>
   <p>Other options when floor space is short: a slim or pencil tree, which needs about half the floor of a full fir, or a 3 to 4 ft tabletop tree on a side table or a console.</p>
   <h2 id="open-floor-plan">In an open floor plan</h2>
   <p>Put the tree against a wall or a large piece of furniture that faces the seating area, so it belongs to the living room and not to the kitchen or the hall. Keep it out of the line between the kitchen and the sofa, which is the path people walk most.</p>
@@ -188,8 +187,7 @@ ${h.sizeTable()}
   <h2 id="ventana">Junto a la ventana</h2>
   <p>Un árbol en la ventana se ve desde la calle. A cambio, entra menos luz y no puedes cerrar la cortina. Ponerlo a un lado de la ventana mantiene casi toda la luz y las luces del árbol se siguen viendo desde fuera.</p>
   <h2 id="sala-pequena">En una sala pequeña, cambia un mueble por el árbol</h2>
-  <p>En una sala pequeña, el piso más fácil de encontrar está debajo de algo que puedes guardar un mes: un sillón, una mesita, una planta o una pila de sillas. En la muestra de abajo el árbol está donde antes estaban las sillas plásticas apiladas, y el resto de la sala no cambia.</p>
-  ${h.pair("/img/rooms/sala-panama-before.webp", "/img/rooms/sala-panama-xmas-tropical.webp", SALA_BEFORE_ALT_ES, "La misma sala con un árbol de Navidad estilo Navidad tropical donde estaban las sillas apiladas: adornos tejidos, estrella de ratán y base de cesta. Sofás, televisor, ventanas y piso sin cambios", "Después, Navidad tropical", "Sala de muestra en Panamá. Ideas generadas con IA, no productos ni medidas exactas.")}
+  <p>En una sala pequeña, el piso más fácil de encontrar está debajo de algo que puedes guardar un mes: un sillón, una mesita, una planta o una pila de sillas.</p>
   <p>Si el espacio es muy poco, hay dos opciones más: un árbol delgado, que ocupa más o menos la mitad del piso de uno frondoso, o un árbol de mesa de 90 cm a 1,20 m sobre una mesita o un aparador.</p>
   <h2 id="espacio-abierto">En un espacio abierto</h2>
   <p>Ponlo contra una pared o un mueble grande que mire hacia los sofás, para que forme parte de la sala. Déjalo fuera del camino entre la cocina y el sofá, que es el paso que más se usa.</p>
@@ -219,14 +217,14 @@ ${h.sizeTable()}
     desc: "Six Christmas tree themes with the ornaments, lights, topper and skirt for each: Classic warmth, Winter wonderland, Nordic minimal, Pink coquette, Heritage tartan and Tropical Christmas.",
     eyebrow: "Christmas tree themes",
     h1: "Six Christmas tree themes, and what goes on each",
-    lede: "A theme is a short list: a few ornament colours, one kind of light, a topper and a skirt. These are the six themes in DecoHero's Christmas mode, with the exact parts of each. Three are shown on the same sample apartment so you can compare them.",
+    lede: "A theme is a short list: a few ornament colours, one kind of light, a topper and a skirt. These are the six themes in DecoHero's Christmas mode, with the exact parts of each. Three are shown on the same sample basement so you can compare them.",
     og: "/img/rooms/xmas-living-room-nordic.webp",
     body: (h) => `
 <section class="prose">
   <div class="trio">
-    ${h.fig("/img/rooms/xmas-living-room-classic.webp", "Sample living room with a Christmas tree in Classic warmth style: red and gold baubles, warm lights, a star and gifts on a red tree skirt", "Classic warmth")}
-    ${h.fig("/img/rooms/xmas-living-room-nordic.webp", "The same living room with a Christmas tree in Nordic minimal style: a few pale wooden ornaments, warm white lights, a basket collar and two white gifts", "Nordic minimal")}
-    ${h.fig("/img/rooms/xmas-living-room-tropical.webp", "The same living room with a Christmas tree in Tropical Christmas style: woven and coral ornaments, a rattan star, a basket base and gifts with green leaves", "Tropical Christmas")}
+    ${h.fig("/img/rooms/xmas-living-room-classic.webp", "Sample basement with a Christmas tree in Classic warmth style: red and gold baubles, warm lights, a star and gifts on a red tree skirt", "Classic warmth")}
+    ${h.fig("/img/rooms/xmas-living-room-nordic.webp", "The same basement with a Christmas tree in Nordic minimal style: a few pale wooden ornaments, warm white lights, a basket collar and two white gifts", "Nordic minimal")}
+    ${h.fig("/img/rooms/xmas-living-room-tropical.webp", "The same basement with a Christmas tree in Tropical Christmas style: woven and coral ornaments, a rattan star, a basket base and gifts with green leaves", "Tropical Christmas")}
   </div>
   <p class="sample-note">Sample room. Designs are AI-generated ideas, not exact products or measurements.</p>
   <h2 id="classic">Classic warmth</h2>
@@ -241,7 +239,6 @@ ${h.sizeTable()}
   <p>A dark green tree with wide tartan ribbon woven through the branches, in navy-and-green Black Watch and in red tartan, plus brass bells and a few deep red and antique gold baubles. A tartan bow on top, a woven rattan collar and gifts in kraft paper with tartan ribbon. It fits farmhouse and classic rooms, and rooms with a fireplace.</p>
   <h2 id="tropical">Tropical Christmas</h2>
   <p>For a home in a hot climate: warm white lights, ornaments in natural wood and woven rattan, seashells and soft coral baubles, a woven rattan star and a seagrass basket collar. Gifts in kraft paper with green leaves under the ribbon. Nothing snowy. It pairs well with tropical modern, coastal and boho rooms.</p>
-  ${h.pair("/img/rooms/sala-panama-before.webp", "/img/rooms/sala-panama-xmas-tropical.webp", SALA_BEFORE_ALT, "The same room with a Christmas tree in Tropical Christmas style where the stacked chairs stood: woven ornaments, a rattan star and a basket base", "After, Tropical Christmas", "Tropical Christmas in a sample living room in Panama. AI-generated ideas.")}
   <h2 id="choose">How to choose a theme for your room</h2>
   <p>Start from what is already in the room. Pick ornament colours that repeat one colour you already have, such as the wood of the floor, a cushion or a rug, and match the lights to your lamps: warm white for most rooms, cooler white only with cool, bright interiors. If you can't decide, try two or three on a photo of your room and compare them side by side.</p>
 </section>`,

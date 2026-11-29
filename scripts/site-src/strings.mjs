@@ -75,10 +75,10 @@ export const strings = {
     xmas_cta: "Try Christmas mode",
     xmas_note: "One tree design uses one credit. Tree sizes are estimates, so measure your ceiling before you order.",
     xmas_examples: "The same sample room with three tree styles",
-    xmas_before_alt: "Sample living room before: beige sofa, brown armchair, glass coffee table and a TV on a pine chest",
-    xmas_classic_alt: "The same living room with a Christmas tree in Classic warmth style in the corner between the sofa and the armchair: red and gold baubles, warm lights, a star on top and wrapped gifts on a red tree skirt",
-    xmas_nordic_alt: "The same living room with a slim Christmas tree in Nordic minimal style between the sofa and the armchair: a few pale ornaments, a basket base and two white gifts",
-    xmas_tropical_alt: "The same living room with a Christmas tree in Tropical Christmas style in the corner between the sofa and the armchair: woven and blush ornaments, a rattan star, a basket base and gifts wrapped with green leaves",
+    xmas_before_alt: "Sample basement den before: a blue sectional sofa, a treadmill and an empty corner",
+    xmas_classic_alt: "The same basement with a Christmas tree in Classic warmth style in the empty corner, clear of the sofa: red and gold baubles, warm lights and gifts on a red tree skirt",
+    xmas_nordic_alt: "The same basement with a Christmas tree in Nordic minimal style in the empty corner, clear of the sofa: pale ornaments, a basket base and two white gifts",
+    xmas_tropical_alt: "The same basement with a Christmas tree in Tropical Christmas style in the empty corner, clear of the sofa: woven and blush ornaments, a rattan star and a basket base",
     nav_xmas: "Christmas",
     // Hero toggle above the before/after slider. Same words as the mode switch in the app.
     hero_toggle_label: "Sample to compare",
@@ -99,10 +99,10 @@ export const strings = {
     xg_before_alt: "Sample room before: {room}",
     xg_after_alt: "The same room, {room}, with a Christmas tree in {style} style",
     ba_before_xmas_img: "/img/rooms/sala-panama-before.webp",
-    ba_after_xmas_img: "/img/rooms/sala-panama-xmas-tropical.webp",
-    ba_after_xmas: "After, {{tree_tropical}}",
+    ba_after_xmas_img: "/img/rooms/sala-panama-xmas-nordic.webp",
+    ba_after_xmas: "After, {{tree_nordic}}",
     ba_before_xmas_alt: "Sample living room in Panama before: brown sofas, tiled floor, barred windows, a ceiling fan and stacked plastic chairs next to the TV",
-    ba_after_xmas_alt: "The same room with a Christmas tree in Tropical Christmas style in the empty corner by the window: woven ornaments, a rattan star and a basket base. Sofas, TV, windows and floor are unchanged",
+    ba_after_xmas_alt: "The same room with a slim Christmas tree in Nordic minimal style in the empty corner by the window, clear of the TV and the sofas: pale ornaments and a basket base. Sofas, TV, windows and floor are unchanged",
     // Seasonal replacement for hero_note. The template uses this one; put hero_note back in January.
     hero_note_xmas: "Also redesigns any room in 12 interior styles. 1 free design when you sign in with Google.",
     styles_eyebrow: "The styles",
@@ -236,10 +236,10 @@ export const strings = {
     xmas_cta: "Prueba el modo Navidad",
     xmas_note: "Un diseño con árbol usa un crédito. El tamaño es un cálculo aproximado: mide tu techo antes de hacer el pedido.",
     xmas_examples: "La misma sala de muestra con tres estilos de árbol",
-    xmas_before_alt: "Sala de muestra antes: sofá beige, sillón marrón, mesa de centro de vidrio y un televisor sobre una cómoda de pino",
-    xmas_classic_alt: "La misma sala con un árbol de Navidad en estilo Clásico cálido en la esquina entre el sofá y el sillón: bolas rojas y doradas, luces cálidas, una estrella arriba y regalos sobre un pie de árbol rojo",
-    xmas_nordic_alt: "La misma sala con un árbol de Navidad delgado en estilo Nórdico entre el sofá y el sillón: pocos adornos claros, base de canasta y dos regalos blancos",
-    xmas_tropical_alt: "La misma sala con un árbol de Navidad en estilo Navidad tropical en la esquina entre el sofá y el sillón: adornos tejidos y rosados, estrella de ratán, base de canasta y regalos envueltos con hojas verdes",
+    xmas_before_alt: "Sótano de muestra antes: sofá seccional azul, una caminadora y una esquina vacía",
+    xmas_classic_alt: "El mismo sótano con un árbol de Navidad en estilo Clásico cálido en la esquina vacía, lejos del sofá: esferas rojas y doradas, luces cálidas y regalos sobre un pie de árbol rojo",
+    xmas_nordic_alt: "El mismo sótano con un árbol de Navidad en estilo Nórdico en la esquina vacía, lejos del sofá: adornos claros, base de canasta y dos regalos blancos",
+    xmas_tropical_alt: "El mismo sótano con un árbol de Navidad en estilo Navidad tropical en la esquina vacía, lejos del sofá: adornos tejidos y rosados, estrella de ratán y base de canasta",
     nav_xmas: "Navidad",
     // Selector del hero, sobre el antes y después. Las mismas palabras que el selector de modo en la app.
     hero_toggle_label: "Muestra para comparar",
@@ -258,10 +258,10 @@ export const strings = {
     xg_before_alt: "Espacio de muestra antes: {room}",
     xg_after_alt: "El mismo espacio, {room}, con un árbol de Navidad en estilo {style}",
     ba_before_xmas_img: "/img/rooms/sala-panama-before.webp",
-    ba_after_xmas_img: "/img/rooms/sala-panama-xmas-tropical.webp",
-    ba_after_xmas: "Después, {{tree_tropical}}",
+    ba_after_xmas_img: "/img/rooms/sala-panama-xmas-nordic.webp",
+    ba_after_xmas: "Después, {{tree_nordic}}",
     ba_before_xmas_alt: "Sala de muestra en Panamá antes: sofás marrones, piso de baldosas, ventanas con rejas, abanico de techo y sillas plásticas apiladas junto al televisor",
-    ba_after_xmas_alt: "La misma sala con un árbol de Navidad en estilo Navidad tropical en la esquina libre junto a la ventana: adornos tejidos, estrella de ratán y base de canasta. Los sofás, el televisor, las ventanas y el piso no cambian",
+    ba_after_xmas_alt: "La misma sala con un árbol de Navidad esbelto en estilo Nórdico en la esquina libre junto a la ventana, sin tapar el televisor ni los sofás: adornos claros y base de canasta. Los sofás, el televisor, las ventanas y el piso no cambian",
     // Reemplazo de temporada para hero_note. La plantilla usa este; en enero vuelve hero_note.
     hero_note_xmas: "También rediseña cualquier espacio en 12 estilos de interiorismo. 1 diseño gratis al iniciar sesión con Google.",
     styles_eyebrow: "Los estilos",
@@ -385,9 +385,9 @@ export const sampleRooms = {
 export const heroSamples = {
   en: {
     xmas: [
-      { tree: "tropical", img: "/img/rooms/sala-panama-xmas-tropical.webp", altKey: "ba_after_xmas_alt" },
-      { tree: "classic", img: "/img/rooms/sala-panama-xmas-classic.webp", alt: "The same room with a Christmas tree in Classic warmth style in the corner by the window: red and gold baubles, warm lights, a star on top and gifts on a red tree skirt. Sofas, TV, windows and floor are unchanged" },
-      { tree: "nordic", img: "/img/rooms/sala-panama-xmas-nordic.webp", alt: "The same room with a slim Christmas tree in Nordic minimal style in the corner by the window: pale ornaments, a basket base and two white gifts. Sofas, TV, windows and floor are unchanged" },
+      { tree: "nordic", img: "/img/rooms/sala-panama-xmas-nordic.webp", altKey: "ba_after_xmas_alt" },
+      { tree: "tartan", img: "/img/rooms/sala-panama-xmas-tartan.webp", alt: "The same room with a Christmas tree in Tartan style in the empty corner by the window, clear of the TV and the sofas: plaid ribbon, a red bow on top and a basket base" },
+      { tree: "winter", img: "/img/rooms/sala-panama-xmas-winter.webp", alt: "The same room with a snowy flocked Christmas tree in Winter wonderland style in the empty corner by the window, clear of the TV and the sofas, on a white tree skirt" },
     ],
     rooms: [
       { style: "japandi", img: "/img/rooms/living-room-japandi.webp", altKey: "ba_after_alt" },
@@ -397,9 +397,9 @@ export const heroSamples = {
   },
   es: {
     xmas: [
-      { tree: "tropical", img: "/img/rooms/sala-panama-xmas-tropical.webp", altKey: "ba_after_xmas_alt" },
-      { tree: "classic", img: "/img/rooms/sala-panama-xmas-classic.webp", alt: "La misma sala con un árbol de Navidad en estilo Clásico cálido en la esquina junto a la ventana: esferas rojas y doradas, luces cálidas, estrella en la punta y regalos sobre un pie de árbol rojo. Los sofás, el televisor, las ventanas y el piso no cambian" },
-      { tree: "nordic", img: "/img/rooms/sala-panama-xmas-nordic.webp", alt: "La misma sala con un árbol de Navidad esbelto en estilo Nórdico en la esquina junto a la ventana: adornos claros, base de canasta y dos regalos blancos. Los sofás, el televisor, las ventanas y el piso no cambian" },
+      { tree: "nordic", img: "/img/rooms/sala-panama-xmas-nordic.webp", altKey: "ba_after_xmas_alt" },
+      { tree: "tartan", img: "/img/rooms/sala-panama-xmas-tartan.webp", alt: "La misma sala con un árbol de Navidad en estilo Tartán en la esquina libre junto a la ventana, sin tapar el televisor ni los sofás: cinta escocesa, un lazo rojo arriba y base de canasta" },
+      { tree: "winter", img: "/img/rooms/sala-panama-xmas-winter.webp", alt: "La misma sala con un árbol nevado en estilo Invierno blanco en la esquina libre junto a la ventana, sin tapar el televisor ni los sofás, sobre un pie de árbol blanco" },
     ],
     rooms: [
       { style: "coastal", img: "/img/rooms/sala-panama-coastal.webp", altKey: "ba_after_alt" },
@@ -420,28 +420,17 @@ export const heroSamples = {
 export const xmasGallery = [
   // Nov 29 2026: only rooms where the tree stands where a person would put one (a corner or against a wall),
   // never in the middle of the floor, in front of a TV or desk, in a walkway or crowding seats. Dropped for that
-  // reason: kitchen, entry hall, studio, home office, terrace (no spot passes); cabin, kids room and loft use corner re-renders.
-  { id: "apartamento-latam", tree: "tropical", shape: "landscape",
-    en: { name: "High-rise apartment", alt: "high-rise apartment living room with a grey sofa and a balcony door" },
-    es: { name: "Apartamento en torre", alt: "sala de un apartamento en torre con sofá gris y puerta al balcón" } },
+  // reason: kitchen, entry hall, studio, home office, terrace (no spot passes). Stricter Nov 29 rule: the tree may not cover
+  // any part of a seat, TV, bed or desk, so the apartment, bedroom and kids room are out too.
   { id: "dining-room", tree: "classic", shape: "landscape",
     en: { name: "Dining room", alt: "dining room with a wooden table, six chairs and a chandelier" },
     es: { name: "Comedor", alt: "comedor con mesa de madera, seis sillas y una lámpara de araña" } },
   { id: "sunroom", tree: "nordic", shape: "landscape",
     en: { name: "Sunroom", alt: "sunroom with a rattan sofa and garden windows" },
     es: { name: "Solárium", alt: "solárium con sofá de ratán y ventanales al jardín" } },
-  { id: "basement-den", tree: "coquette", shape: "landscape",
-    en: { name: "Basement den", alt: "basement den with a low ceiling, a blue sofa and a TV" },
-    es: { name: "Sótano", alt: "sótano de techo bajo con sofá azul y televisor" } },
-  { id: "bedroom", tree: "nordic", shape: "landscape",
-    en: { name: "Bedroom", alt: "plain bedroom with a metal bed frame and a window" },
-    es: { name: "Dormitorio", alt: "dormitorio sencillo con cama de metal y ventana" } },
   { id: "cabin-living", tree: "classic", shape: "landscape",
     en: { name: "Cabin", alt: "pine cabin living room with a wood stove and a leather sofa" },
     es: { name: "Cabaña", alt: "sala de una cabaña de pino con estufa de leña y sofá de cuero" } },
-  { id: "kids-room", tree: "classic", shape: "landscape",
-    en: { name: "Kids' room", alt: "child's bedroom with a single bed and a bookshelf" },
-    es: { name: "Cuarto infantil", alt: "cuarto infantil con cama individual y librero" } },
   { id: "loft-high-ceiling", tree: "winter", shape: "portrait",
     en: { name: "Loft", alt: "loft with a high ceiling, a brick wall and factory windows" },
     es: { name: "Loft", alt: "loft de techo alto con pared de ladrillo y ventanales" } },
