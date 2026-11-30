@@ -52,7 +52,7 @@ expect() { # expect <code> <path>
 }
 
 # Pages that must work.
-for path in / /es /privacy /terms /es/privacy /es/terms /app /app/about; do
+for path in / /es /privacy /terms /es/privacy /es/terms /app /app/about /favicon.ico /img/logo.svg /app/favicon.ico; do
   expect 200 "$path"
 done
 
